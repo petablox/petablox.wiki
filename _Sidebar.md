@@ -1,92 +1,68 @@
 # Table of Contents
-* [Home]("https://github.com/petablox-project/petablox/wiki/")
-**[Organization of this Guide]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
-**[[Acknowledgments]]
+* [Home]("https://github.com/petablox-project/petablox/wiki")
+* [Organization of this Guide]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+* [[Acknowledgments]]
 
-**[Guide for End-Users](enduser_guide.html)
-*
-**[What is Chord?](whatis.html)
-**[Getting Started](start.html)
-*
-**[Downloading Binaries](start.html#id1)
-**[Downloading Source Code](start.html#id2)
-**[Compiling the Source Code](start.html#id3)
-**[Running Chord](start.html#id4)
-
-**[Chord Properties](properties.html)
-*
-**[How to Set Properties](properties.html#id1)
-**[Recognized Properties](properties.html#id2)
-*
-**[Java Program Properties](properties.html#id3)
-**[Analysis Scope Properties](properties.html#id4)
-**[Functionality Properties](properties.html#id5)
-**[Project Properties](properties.html#id6)
-**[Instrumentation Properties](properties.html#id7)
-**[Caching Properties](properties.html#id8)
-**[Chord JVM Properties](properties.html#id9)
-**[BDD Properties](properties.html#id10)
-**[Output Location Properties](properties.html#id11)
-
-
-**[Setting up a Java Program for Analysis]
-**[Analysis Scope Construction]
-*
-**[Scope Reuse]
-**[Scope Construction Algorithms]
-*
-**[Rapid Type Analysis]
-**[Class Hierarchy Analysis]
-**[Dynamic Analysis]
-
-**[Scope Exclusion]
-
-**[Predefined Analyses]
-*
-**[Running an Analysis]
-**[Points-to and Call-Graph Analyses]
-*
-**[Context-Insensitive Analysis]
-**[Context-Sensitive Analysis]
-
-**[Static Datarace Analysis]
-**[Static Deadlock Analysis]
-
-
-**[Guide for Developers]
-*
-**[Architecture of Chord]
-**[Java Program Representation]
-*
-**[Pretty-Printing]
-**[Whole Program]
-**[Class Members]
-**[Methods]
-**[Control-Flow Graphs]
-**[Quads]
-**[Traversing Quadcode]
-
-**(project.html)[A Chord Project: Tasks, Targets, and Dependencies]
-**(writing.html)[Writing an Analysis]
-*
-**(writing.html#sec:java)[JavaAnalysis]
-**(writing.html#id2)[ProgramDom]
-**(writing.html#id3)[ProgramRel]
-**(writing.html#sec:dlog)[DlogAnalysis]
-**(writing.html#sec:dynamic)[DynamicAnalysis]
-**(writing.html#sec:rhs)[RHSAnalysis]
-
-**(running.html)[Running an Analysis]
-**(dynamic.html)[Dynamic Analysis)
-*
-**(dynamic.html#id1)[Writing a Dynamic Analysis]
-**(dynamic.html#id2)[Compiling and Running a Dynamic Analysis]
-**(dynamic.html#id3)[Common Dynamic Analysis Events]
-
-**(datalog.html)[Datalog Analysis]
-*
-**(datalog.html#id1)[Writing a Datalog Analysis]
-**(datalog.html#id2)[Tuning Performance]
-**(datalog.html#sec:bdd)[BDD Representation]
+*[Guide for End-Users]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[What is Chord?]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[Getting Started]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Downloading Binaries]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Downloading Source Code]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Compiling the Source Code]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Running Chord]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[Chord Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[How to Set Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Recognized Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Java Program Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Analysis Scope Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Functionality Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Project Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Instrumentation Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Caching Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Chord JVM Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[BDD Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Output Location Properties]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[Setting up a Java Program for Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[Analysis Scope Construction]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Scope Reuse]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Scope Construction Algorithms]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Rapid Type Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Class Hierarchy Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Dynamic Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Scope Exclusion]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[Predefined Analyses]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Running an Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Points-to and Call-Graph Analyses]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Context-Insensitive Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Context-Sensitive Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Static Datarace Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Static Deadlock Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+**[Guide for Developers]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Architecture of Chord]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Java Program Representation]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Pretty-Printing]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Whole Program]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Class Members]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Methods]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Control-Flow Graphs]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Quads]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Traversing Quadcode]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***(project.html)[A Chord Project: Tasks, Targets, and Dependencies]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***(writing.html)[Writing an Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****(writing.html#sec:java)[JavaAnalysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****(writing.html#id2)[ProgramDom]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****(writing.html#id3)[ProgramRel]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****(writing.html#sec:dlog)[DlogAnalysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****(writing.html#sec:dynamic)[DynamicAnalysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****(writing.html#sec:rhs)[RHSAnalysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Running an Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Dynamic Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Writing a Dynamic Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Compiling and Running a Dynamic Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Common Dynamic Analysis Events]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+***[Datalog Analysis]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
+****[Writing a Datalog Analysis]("https://github.com/petablox-project/petablox/wiki/Writing-a-Datalog-Analysis")
+****[Tuning Performance]("https://github.com/petablox-project/petablox/wiki/Tuning-Performance")
+****[BDD Representation]("https://github.com/petablox-project/petablox/wiki/BDD-Representation")
 
 
