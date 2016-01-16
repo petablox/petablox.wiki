@@ -1,7 +1,7 @@
 # Table of Contents
 * [[Home]]
 * [Guide for End-Users](Guide-for-End-Users)
-  * [What is Chord?](What-is-Chord)
+  * [What is Chord?](What-is-Chord%3F)
   * [Getting Started](Getting-Started)
   * [Downloading Binaries](Downloading-Binaries)
     * [Downloading Source Code](Downloading-Source-Code)
