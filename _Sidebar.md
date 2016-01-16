@@ -2,7 +2,7 @@
 * [Home](https://github.com/petablox-project/petablox/wiki)
 * [Guide for End-Users](Guide-for-End-Users)
 * [What is Chord?](https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide)
-  * [Getting Started](https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide)
+ * [Getting Started](https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide)
   * [Downloading Binaries](https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide)
     * [Downloading Source Code](https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide)
     * [Compiling the Source Code](https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide)
