@@ -1,4 +1,4 @@
-## *Outdated*
+### Under Construction
 <p>Petablox uses <a href="http://joeq.sourceforge.net/">Joeq</a> to translate
 Java bytecode, one class file at a time, into a three-address-like
 intermediate representation of the input Java program called <i>quadcode</i>.  This chapter describes all aspects of quadcode and how it
