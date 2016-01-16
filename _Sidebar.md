@@ -1,5 +1,5 @@
 # Table of Contents
-* [Preface]("https://github.com/petablox-project/petablox/wiki/")
+* [Home]("https://github.com/petablox-project/petablox/wiki/")
 **[Organization of this Guide]("https://github.com/petablox-project/petablox/wiki/Organization-of-this-Guide")
 **[[Acknowledgments]]
 
