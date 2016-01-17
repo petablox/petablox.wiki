@@ -9,9 +9,9 @@ a set of data/control dependencies between tasks and targets.
 <p>The project built in a particular run is of either of the following two kinds,
 depending upon whether the value of property <tt>petablox.classic</tt> is true or false, respectively.
 <ul><li>a <i>classic project</i>, represented as an object of
-class <a href="http://petablox.stanford.edu/javadoc/petablox/project/ClassicProject.html"><tt>petablox.project.ClassicProject</tt></a>.
+class <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ClassicProject.html"><tt>petablox.project.ClassicProject</tt></a>.
 <li>a <i>modern project</i>, represented as an object of
-class <a href="http://petablox.stanford.edu/javadoc/petablox/project/ModernProject.html"><tt>petablox.project.ModernProject</tt></a>.
+class <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ModernProject.html"><tt>petablox.project.ModernProject</tt></a>.
 </ul>
 The project representation can be obtained by calling static method <tt>g()</tt> of the
 corresponding class.
@@ -31,7 +31,7 @@ Petablox: those written imperatively in Java and those written declaratively in
 Datalog.  They are summarized in the following table:
 <table border=1 cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
 
-Kind: </td><td colspan="1" align="CENTER"> imperative (see Chapter <a href="writing.html">*</a>) </td><td colspan="1" align="CENTER"> declarative (see Chapter <a href="datalog.html">*</a>) </td></tr>
+Kind: </td><td colspan="1" align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>) </td><td colspan="1" align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
 <tr><td colspan="1" align="LEFT">
 Location: </td><td colspan="1" align="CENTER">
   <table><tbody><tr><td colspan="1" align="CENTER">
@@ -42,7 +42,7 @@ Location: </td><td colspan="1" align="CENTER">
 <tr><td colspan="1" align="CENTER">
 from a <tt>@Petablox</tt>-annotated class implementing </td></tr>
 <tr><td colspan="1" align="CENTER">
-interface <a href="http://petablox.stanford.edu/javadoc/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a> 
+interface <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a> 
   </td></tr></tbody></table>
  </td><td colspan="1" align="CENTER">
   <table><tbody><tr><td colspan="1" align="CENTER">
@@ -61,7 +61,7 @@ Form: </td><td colspan="1" align="CENTER">
 
   an instance of class </td></tr>
 <tr><td colspan="1" align="CENTER">
-<a href="http://petablox.stanford.edu/javadoc/petablox/project/analyses/DlogAnalysis.html"><tt>petablox.project.analyses.DlogAnalysis</tt></a>
+<a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/analyses/DlogAnalysis.html"><tt>petablox.project.analyses.DlogAnalysis</tt></a>
   </td></tr></tbody></table>
 
 </td></tr></tbody></table>
@@ -106,7 +106,7 @@ The dependency graph is as follows:
 <div align="center"><p>
 <img alt="" src="dependency_graph.png">
 </p></div>
-Class <a href="http://petablox.stanford.edu/javadoc/petablox/project/ClassicProject.html"><tt>petablox.project.ClassicProject</tt></a>
+Class <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ClassicProject.html"><tt>petablox.project.ClassicProject</tt></a>
 provides a rich API (in the form of public instance methods) for accessing tasks
 and targets in the project, for running tasks, and for resetting tasks and
 targets.  The most commonly used methods are as follows:
@@ -163,7 +163,7 @@ methods <tt>resetTaskDone(name)</tt> and <tt>resetTrgtDone(name)</tt> can be use
 to set the done bit to false.
 <p>It is possible to run tasks from the command-line of Petablox by specifying the value of property
 <tt>petablox.run.analyses</tt> as a comma-separated list of the names of tasks to be run in order
-(see Chapter <a href="running.html">*</a>).
+(see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Running-an-Analysis">*</a>).
 <p>We next illustrate the above concepts using the above example.
 Suppose Petablox is run with the value of property <tt>petablox.run.analyses</tt> as "<tt>T4</tt>".
 This causes <tt>runTask(T4)</tt> to be called.  The done bit of task <tt>T4</tt> is initialized to false.
