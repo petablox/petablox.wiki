@@ -1,14 +1,14 @@
 <p>This chapter describes how to run an analysis in Petablox.  Broadly, there are two
 kinds of analyses in Petablox: those written imperatively in Java and those written
 declaratively in Datalog. They are summarized in the following table:
-<table cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
+<table cellpadding=10><tbody><tr><td  align="LEFT">
 
 Kind:
   </td><td  align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>)
   </td><td  align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
 <tr><td  align="LEFT">
 Location:
-  </td><td  align="CENTER"> <table><tbody><tr><td colspan="1" align="CENTER">
+  </td><td  align="CENTER"> <table><tbody><tr><td  align="CENTER">
 
     a <tt>.class</tt> file in the path denoted by property </td></tr>
 <tr><td  align="CENTER">
@@ -65,22 +65,22 @@ whether the analysis is written imperatively in Java or declaratively in
 Datalog, respectively.
 <p>Petablox provides shorthand ways for specifying analysis paths by means of the
 following six properties:
-<table cellpadding=10><tbody><tr><td colspan="1" align="CENTER">
+<table cellpadding=10><tbody><tr><td  align="CENTER">
 
 Analysis Kind
-  </td><td colspan="1" align="CENTER"> Predefined
-  </td><td colspan="1" align="CENTER"> User-defined
-  </td><td colspan="1" align="CENTER"> All </td></tr>
-<tr><td colspan="1" align="CENTER">
+  </td><td  align="CENTER"> Predefined
+  </td><td  align="CENTER"> User-defined
+  </td><td  align="CENTER"> All </td></tr>
+<tr><td  align="CENTER">
 imperative
-  </td><td colspan="1" align="LEFT"> <tt>petablox.std.java.analysis.path</tt>
-  </td><td colspan="1" align="LEFT"> <tt>petablox.ext.java.analysis.path</tt>
-  </td><td colspan="1" align="LEFT"> <tt>petablox.java.analysis.path</tt> </td></tr>
-<tr><td colspan="1" align="CENTER">
+  </td><td  align="LEFT"> <tt>petablox.std.java.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.ext.java.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.java.analysis.path</tt> </td></tr>
+<tr><td  align="CENTER">
 declarative
-  </td><td colspan="1" align="LEFT"> <tt>petablox.std.dlog.analysis.path</tt>
-  </td><td colspan="1" align="LEFT"> <tt>petablox.ext.dlog.analysis.path</tt>
-  </td><td colspan="1" align="LEFT"> <tt>petablox.dlog.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.std.dlog.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.ext.dlog.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.dlog.analysis.path</tt>
 </td></tr></tbody></table>
 
 <p>The paths specified by the <tt>petablox.std.*.analysis.path</tt> properties
