@@ -18,10 +18,10 @@ you can download the sources (see Section [*](#id2)) and build them yourself (se
 <h3><a name="id2">Downloading Source Code</a></h3>
 
 <p>To obtain Petablox's source code, download and uncompress the following files:
-<ul><li>Mandatory: file (http://jpetablox.googlecode.com/files/petablox-src-2.0.tar.gz">petablox-src-2.0.tar.gz</a>,
+<ul><li>Mandatory: <a href="https://github.com/petablox-project/petablox/releases">Petablox Releases</a>,
 which contains Petablox's source code and jars of libraries used by Petablox.
 <li>Optional: file
-(http://jpetablox.googlecode.com/files/petablox-libsrc-2.0.tar.gz">petablox-libsrc-2.0.tar.gz</a>, which contains the source code of libraries used
+<a href="https://github.com/petablox-project">petablox-libsrc-2.0.tar.gz</a>, which contains the source code of libraries used
 by Petablox (e.g., Soot, javassist, bddbddb, etc.)
 </ul>
 <p>Alternatively, you can obtain the latest development snapshot from the SVN repository by running the following command:
