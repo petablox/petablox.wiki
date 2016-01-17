@@ -15,13 +15,9 @@ that analysis.
 <p>Each analysis in Petablox has a unique name that can be used to run the
 analysis from the command-line.  You can obtain the names of all analyses
 predefined in Petablox by running the following command:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
-
 <pre>
 ant -Dpetablox.out.dir=&lt;OUT_DIR&gt; -Dpetablox.print.project=true run
 </pre>
-</td></tr></tbody></table>
 
 <p>This command produces files <tt>targets_sortby_name.html</tt>, <tt>targets_sortby_kind.html</tt>,
 and <tt>targets_sortby_producers.html</tt> in directory <tt>&lt;OUT_DIR&gt;</tt>.  These
@@ -30,29 +26,21 @@ Petablox, along with the inputs and outputs of each analysis.
 <p>The following command runs the analysis
 named <tt>&lt;ANALYSIS_NAME&gt;</tt> on the program specified by directory <tt>&lt;WORK_DIR&gt;</tt>
 (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a> for how to setup a program):
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=&lt;ANALYSIS_NAME&gt; run
 </pre>
-</td></tr></tbody></table>
 
 <p>For instance, the following command runs a basic may-alias and call-graph
 analysis (called 0CFA) provided in Petablox:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=cipa-0cfa-dlog run
 </pre>
-</td></tr></tbody></table>
 
 <p>This instructs Petablox to run the analysis named <tt>cipa-0cfa-dlog</tt>,
 which is defined in file <tt>main/src/petablox/analyses/alias/cipa_0cfa.dlog</tt>.
 <p>The output of the above command is of the form:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <font size="-1"><pre>
 Buildfile: build.xml
@@ -92,7 +80,6 @@ BUILD SUCCESSFUL
 Total time: 28 seconds
 </pre>
 </font>
-</td></tr></tbody></table>
 
 <p>The 0CFA analysis consumes and produces multiple <i>program relations</i>.  The
 consumed program relations include <tt>MputStatFldInst</tt> and <tt>statIM</tt>,
@@ -132,8 +119,6 @@ by users.  For the above example, this directory is
 <p>The verbosity of Petablox's output is controlled by property
 <tt>petablox.verbose</tt>, whose default value is 1.  At verbosity level 0, the above
 command produces less voluminous output of the form:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <font size="-1"><pre>
 Buildfile: build.xml
@@ -147,7 +132,6 @@ BUILD SUCCESSFUL
 Total time: 26 seconds
 </pre>
 </font>
-</td></tr></tbody></table>
 
 
 <h3><a name="id2">Points-to and Call-Graph Analyses</a></h3>
@@ -198,13 +182,10 @@ index 0 in domain F).
 <p>The following command can be used to run this analysis on the program specified
 by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a> for how to setup a
 program):
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=cipa-0cfa-dlog run
 </pre>
-</td></tr></tbody></table>
 
 <p>This analysis outputs the following relations:
 <ul><li><i>Call-graph information:</i>
@@ -280,13 +261,10 @@ to invoke.</b>
 <p>The following command can be used to run Petablox's static datarace analysis on the
 program specified by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a>
 for how to setup a program):
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=datarace-java run
 </pre>
-</td></tr></tbody></table>
 
 <p>Directory <tt>examples/datarace_test/</tt> provides a toy Java program on which to
 run the datarace analysis.  First run <tt>ant</tt> in that directory (in order to
@@ -307,13 +285,10 @@ abstract object.
 <p>The following command can be used to run Petablox's static deadlock analysis on the
 program specified by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a>
 for how to setup a program):
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=deadlock-java run
 </pre>
-</td></tr></tbody></table>
 
 <p>Directory <tt>examples/deadlock_test/</tt> provides a toy Java program on which to
 run the deadlock analysis.  First run <tt>ant</tt> in that directory (in order to
