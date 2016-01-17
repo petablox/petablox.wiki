@@ -28,8 +28,6 @@ JavaAnalysis
 <p>Class <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/analyses/JavaAnalysis.html"><tt>petablox.project.analyses.JavaAnalysis</tt></a>
 is the most general template for writing an analysis.  An analysis can be
 created using this template by extending this class as follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 import petablox.project.Petablox;
@@ -60,7 +58,6 @@ public class ExampleAnalysis extends JavaAnalysis {
     }
 }
 </pre>
-</td></tr></tbody></table>
 
 <p>To run the analysis, class <tt>ExampleAnalysis</tt> must be compiled to a
 <tt>.class</tt> file that occurs in some element (directory or jar/zip file) of
@@ -111,8 +108,6 @@ A program domain primarily serves as an input to Datalog analyses
 analysis result) in a Petablox project.  A common way to define a program domain
 is to create a program domain analysis by extending class <tt>ProgramDom</tt> as
 follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 import petablox.project.Petablox;
@@ -138,8 +133,6 @@ public class ExampleDom extends ProgramDom&lt;DOM_TYPE&gt; {
         }
     }
 }
-</pre>
-</td></tr></tbody></table>
 
 <p>To run the analysis, class <tt>ExampleDom</tt> must be compiled to a <tt>.class</tt>
 file that occurs in some element (directory or jar/zip file) of the path
@@ -169,8 +162,6 @@ then you can still define the program domain in a class such as
 with the <tt>@Petablox</tt> annotation (since this annotation causes the class to be 
 egarded as defining an analysis).  Instead, define the analysis in a separate
 class that extends <tt>JavaAnalysis</tt>, as follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 import petablox.project.Petablox;
@@ -190,7 +181,6 @@ public class ExampleAnalysis extends JavaAnalysis {
     }
 }
 </pre>
-</td></tr></tbody></table>
 
 <p>Note that targets <tt>C1</tt>, ..., <tt>Cn</tt> that were declared as consumed in
 the <tt>@Petablox</tt> annotation of class <tt>ExampleDom</tt> (and any other fields
@@ -207,8 +197,6 @@ Datalog analyses (see Section [*](#sec:dlog).  Thus, it is a kind of
 target (i.e., analysis result) in a Petablox project.  A common way to define a
 program relation is to create a program domain analysis by extending class
 <tt>ProgramRel</tt> as follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 import petablox.project.Petablox;
@@ -242,7 +230,6 @@ public class ExampleRel extends ProgramRel {
     }
 }
 </pre>
-</td></tr></tbody></table>
 
 <p>To run the analysis, class <tt>ExampleRel</tt> must be compiled to a <tt>.class</tt>
 file that occurs in some element (directory or jar/zip file) of the path
@@ -318,8 +305,6 @@ then you can still define the program relation in a class such as
 with the <tt>@Petablox</tt> annotation (since this annotation causes the class to be 
 egarded as defining an analysis).  Instead, define the analysis in a separate
 class that extends <tt>JavaAnalysis</tt>, as follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 import petablox.project.Petablox;
@@ -340,7 +325,6 @@ public class ExampleAnalysis extends JavaAnalysis {
     }
 }
 </pre>
-</td></tr></tbody></table>
 
 <p>Note that targets <tt>C1</tt>, ..., <tt>Cn</tt> that were declared as consumed in
 the <tt>@Petablox</tt> annotation of class <tt>ExampleRel</tt> (and any other fields
