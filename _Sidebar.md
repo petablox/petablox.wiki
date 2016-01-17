@@ -1,6 +1,6 @@
 # Table of Contents
-* [[Home]]
-* [Guide for End-Users](Guide-for-End-Users)
+* **[[Home]]**
+* **[Guide for End-Users](Guide-for-End-Users)**
   * [What is Petablox?](What-is-Petablox%3F)
   * [Getting Started](Getting-Started)
     * [Downloading Binaries](Getting-Started#id1)
@@ -34,7 +34,7 @@
       * [Context-Sensitive Analysis](Predefined-Analyses#id4)
     * [Static Datarace Analysis](Predefined-Analyses#id5)
     * [Static Deadlock Analysis](Predefined-Analyses#id6)
-* [Guide for Developers](Guide-for-Developers)
+* **[Guide for Developers](Guide-for-Developers)**
   * [Architecture of Petablox](Architecture-of-Petablox)
   * [Java Program Representation](Java-Program-Representation)
     * [Pretty-Printing](Java-Program-Representation#id1)
