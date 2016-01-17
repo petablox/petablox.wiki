@@ -9,8 +9,8 @@ analyses.  As a result, Petablox has two kinds of users: <i>end-users</i>, who o
 wish to run predefined analyses, and <i>developers</i>, who additionally wish to
 write and run their own analyses.
 <p>For convenience, this user guide consists of two parts: a
-<a href="https://github.com/petablox-project/petablox/wiki/Guide-for-End-Users&#95;guide.html">guide for end-users</a> and a
-<a href="https://github.com/petablox-project/petablox/wiki/Guide-for-Developers&#95;guide.html">guide for developers</a>.  Unlike end-users,
+<a href="https://github.com/petablox-project/petablox/wiki/Guide-for-End-Users">guide for end-users</a> and a
+<a href="https://github.com/petablox-project/petablox/wiki/Guide-for-Developers">guide for developers</a>.  Unlike end-users,
 developers need to understand Petablox's source code and API, and code written by
 them is executed as part of a Petablox run.  Hence, the guide for end-users
 concerns how to run Petablox, and the guide for developers concerns how to extend
