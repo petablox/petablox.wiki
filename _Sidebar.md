@@ -44,7 +44,7 @@
     * [Control-Flow Graphs](Control-Flow-Graphs)
     * [Quads](Quads)
     * [Traversing Quadcode](Traversing-Quadcode)
-    * [A Petablox Project: Tasks, Targets, and Dependencies](A-Petablox-Project-Tasks-Targets-and-Dependencies)
+  * [A Petablox Project: Tasks, Targets, and Dependencies](A-Petablox-Project-Tasks-Targets-and-Dependencies)
   * [Writing an Analysis](Writing-an-Analysis)
     * [JavaAnalysis](JavaAnalysis)
     * [ProgramDom](ProgramDom)
