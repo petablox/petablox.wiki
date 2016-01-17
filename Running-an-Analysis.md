@@ -4,8 +4,8 @@ declaratively in Datalog. They are summarized in the following table:
 <table border=1 cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
 
 Kind:
-  </td><td colspan="1" align="CENTER"> imperative (see Chapter <a href="writing.html">*</a>)
-  </td><td colspan="1" align="CENTER"> declarative (see Chapter <a href="datalog.html">*</a>) </td></tr>
+  </td><td colspan="1" align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>)
+  </td><td colspan="1" align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
 <tr><td colspan="1" align="LEFT">
 Location:
   </td><td colspan="1" align="CENTER"> <table><tbody><tr><td colspan="1" align="CENTER">
@@ -16,7 +16,7 @@ Location:
 <tr><td colspan="1" align="CENTER">
 from a <tt>@Petablox</tt>-annotated class implementing </td></tr>
 <tr><td colspan="1" align="CENTER">
-interface <a href="http://petablox.stanford.edu/javadoc/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a>
+interface <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a>
       </td></tr></tbody></table>
 
   </td><td colspan="1" align="CENTER"> <table><tbody><tr><td colspan="1" align="CENTER">
@@ -47,7 +47,7 @@ ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=&lt;ANALYSIS_NA
 <tt>petablox.properties</tt> that defines various properties of the Java program to be
 analyzed that might be needed by the analysis being run, such as the program's
 main class, the program's application classpath, etc.
-(see Chapter <a href="setup.html">*</a>).
+(see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a>).
 <li><tt>&lt;ANALYSIS_NAME&gt;</tt> is the name of the analysis to run.  More generally, it
 can be a comma-separated list of names of analyses to run in order.
 <li><tt>&lt;JAVA_ANALYSIS_PATH&gt;</tt> is a path specifying all imperative analyses written
@@ -62,7 +62,7 @@ analysis.  Petablox's runtime automatically computes dependencies between analys
 input by another analysis).  Before running the desired analysis named
 <tt>&lt;ANALYSIS_NAME&gt;</tt>, Petablox recursively runs other analyses until the inputs
 to the desired analysis have been computed; it finally runs the desired analysis
-to produce the outputs of that analysis.  Chapter <a href="project.html">*</a> explains
+to produce the outputs of that analysis.  Chapter <a href="https://github.com/petablox-project/petablox/wiki/A-Petablox-Project:-Tasks,-Targets-and-Dependencies">*</a> explains
 this process in detail.  Each of these analyses must occur in the path denoted
 by <tt>&lt;JAVA_ANALYSIS_PATH&gt;</tt> or <tt>&lt;DLOG_ANALYSIS_PATH&gt;</tt>, depending upon
 whether the analysis is written imperatively in Java or declaratively in
@@ -136,5 +136,5 @@ ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=&lt;ANALYSIS_NA
 </pre>
 </td></tr></tbody></table>
 
-<p>Section <a href="predefined.html#id1">*</a> illustrates this command using an example
+<p>Section <a href="https://github.com/petablox-project/petablox/wiki/Predefined-Analyses#id1">*</a> illustrates this command using an example
 predefined analysis in Petablox.
