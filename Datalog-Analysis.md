@@ -1,8 +1,8 @@
 <p>A common way to rapidly prototype an analysis in Petablox is using a declarative
 logic-programming language called Datalog.  This chapter describes all aspects
-of Datalog analyses in Petablox.  Section <a href="#id1">*</a> explains how to
-write and run a Datalog analysis.  Section <a href="#id2">*</a> explains how
-to tune its performance.  Finally, Section <a href="#sec:bdd">*</a> explains the
+of Datalog analyses in Petablox.  Section [*](#id1) explains how to
+write and run a Datalog analysis.  Section [*](#id2) explains how
+to tune its performance.  Finally, Section [*](#sec:bdd) explains the
 representation of BDDs (Binary Decision Diagrams) which are a data structure
 central to executing Datalog analyses.
 
@@ -78,7 +78,7 @@ order for this Datalog analysis.
 Using a `<tt>x</tt>' between two domains, such as <tt>E0xE1</tt>, means that the
 BDD variables assigned to domains <tt>E0</tt> and <tt>E1</tt>
 will be interleaved in the BDD variable order for this Datalog analysis.
-See Section <a href="#sec:bdd">*</a> for more details on BDD representations.
+See Section [*](#sec:bdd) for more details on BDD representations.
 <p>Each Datalog analysis rule is a Horn clause of the form
 "<tt>R(t) :- R1(t1), ..., Rn(tn)</tt>"
 meaning that if relations <tt>R1</tt>, ..., <tt>Rn</tt> contain tuples <tt>t1</tt>, ..., <tt>tn</tt>
@@ -89,10 +89,10 @@ sophisticated optimizations to simplify the rules; besides the BDD variable orde
 the manner in which these rules are expressed heavily affects the performance of
 the solver.  For instance, an important manual optimization involves breaking down
 long rules into multiple shorter rules communicating via intermediate relations.
-See Section <a href="#id2">*</a> for hints on tuning the performance
+See Section [*](#id2) for hints on tuning the performance
 of Datalog analyses.
 <p>Running a Datalog analysis is no different from running any other kind of analysis
-in Petablox.  See Chapter <a href="running.html">*</a> for how to run an analysis.
+in Petablox.  See Chapter <a href="https://github.com/petablox-project/petablox/wiki/Running-an-Analysis">*</a> for how to run an analysis.
 
 <h3><a name="id2">Tuning Performance</a></h3>
 
