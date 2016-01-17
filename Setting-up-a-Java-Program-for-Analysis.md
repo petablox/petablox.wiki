@@ -91,6 +91,6 @@ above.
 <p>The above command does not do much beyond making Petablox load the above
 properties file.  For Petablox to do something interesting,
 additional properties must be set that specify the function(s)
-Petablox must perform.  All functions are summarized in Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id5"> *</a>.
+Petablox must perform.  All functions are summarized in Section<a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id5"> *</a>.
 The most common function is to run one or more analyses on the input program;
-it is described in Chapter <a href="https://github.com/petablox-project/petablox/wiki/Running-an-Analysis">*</a>.
+it is described in Chapter<a href="https://github.com/petablox-project/petablox/wiki/Running-an-Analysis"> *</a>.
