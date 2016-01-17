@@ -4,28 +4,27 @@
 </p></div>
 <b>Petablox Properties</b>
 <p>All inputs to Petablox are specified by means of system properties.  Chapter
-<a href="properties.html">*</a> describes how to set properties and the meaning of each
+<a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties">*</a> describes how to set properties and the meaning of each
 property that is recognized by Petablox.
 <p>The Java program to be analyzed is also specified via properties.  Chapter
-<a href="setup.html">*</a> describes how to setup a Java program for analysis using Petablox.
+<a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a> describes how to setup a Java program for analysis using Petablox.
 <p><b>Java Program Representation</b>
 <p>Petablox analyzes Java bytecode, not Java source code, and thus only requires the
 program's class files.  (Certain analyses, however, present their results at the
 Java source code level, and thus require the program's Java source files as
-well.) Petablox uses the <a href="http://joeq.sourceforce.net/">Joeq</a> Java compiler
+well.) Petablox uses the <a href="http://sable.github.io/soot/">Soot</a> Java compiler
 framework to convert the Java bytecode of the input Java program, one class file
 at a time, into a three-address-like intermediate program representation called
-<i>quadcode</i> that is more suitable for analysis. Chapter <a href="program.html">*</a>
-describes the quadcode representation in detail.
+<i>units</i> that is more suitable for analysis. Chapter <a href="https://github.com/petablox-project/petablox/wiki/Java-Program-Representation">*</a> describes the java program representation in detail.
 <p><b>Analysis Scope Construction</b>
 <p>A pre-requisite to analyzing a Java program using any program analysis
 framework, including Petablox, is to compute the <i>analysis scope</i>: which parts
 of the program to analyze.  Petablox implements several standard scope construction
 algorithms from the literature that differ in aspects such as scalability,
-precision, and usability for the problem at hand.  Chapter <a href="scope.html">*</a>
+precision, and usability for the problem at hand.  Chapter <a href="https://github.com/petablox-project/petablox/wiki/Analysis-Scope-Construction">*</a>
 describes these algorithms in detail.
 <p><b>Writing and Running Analyses</b>
-<p>Petablox provides many standard analyses.  Chapter <a href="predefined.html">*</a> describes
+<p>Petablox provides many standard analyses.  Chapter <a href="https://github.com/petablox-project/petablox/wiki/Predefined-Analyses">*</a> describes
 these analyses and explains how to run them.  Moreover, Petablox allows users to
 write and run their own analyses, possibly atop the provided analyses.
 <p>Each analysis in Petablox is written modularly, independent of other analyses,
@@ -46,7 +45,7 @@ without dependencies between them in parallel.  The parallel runtime is based on
 <a href="http://habanero.rice.edu/hj.html">Habanero-Java</a>, and the semantics of
 the dependencies between analyses is based on the
 <a href="http://habanero.rice.edu/cnc.html">Habanero Concurrent Collections (CnC)</a>
-declarative parallel programming model.  Chapter <a href="project.html">*</a> expands upon
+declarative parallel programming model.  Chapter <a href="https://github.com/petablox-project/petablox/wiki/A-Petablox-Project:-Tasks,-Targets-and-Dependencies">*</a> expands upon
 the modular architecture of analyses in Petablox.
 <p>Petablox provides various <i>analysis templates</i>: classes containing boilerplate
 code that can be extended by users to rapidly prototype different kinds of
@@ -56,8 +55,8 @@ inter-procedural context-sensitive static analysis by merely specifying the
 abstract domain and intra-procedural transfer functions.  Another example is
 DynamicAnalysis, which can be extended by users to write a dynamic analysis by
 merely specifying which of various provided events to instrument, and the
-transfer functions for those events.  Chapters <a href="writing.html">*</a> and
-<a href="running.html">*</a> describe how users can write and run their own analyses in
+transfer functions for those events.  Chapters <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a> and
+<a href="https://github.com/petablox-project/petablox/wiki/Running-an-Analysis">*</a> describe how users can write and run their own analyses in
 Petablox using the provided analysis templates.
 <p><b>Dynamic Analysis</b>
 <p>Petablox uses the <a href="http://www.javassist.org/">Javassist</a> Java bytecode
@@ -75,9 +74,9 @@ used to generate and handle events); and
 (by storing the entire trace of events to a regular file) or in parallel (by
 streaming the trace of events in a piped file).
 </ul>
-<p>Chapter <a href="dynamic.html">*</a> describes all aspects of dynamic analysis in Petablox.
+<p>Chapter <a href="https://github.com/petablox-project/petablox/wiki/Dynamic-Analysis">*</a> describes all aspects of dynamic analysis in Petablox.
 <p><b>Datalog Analysis</b>
 <p>A common way to rapidly prototype an analysis in Petablox is using a declarative
 logic-programming language called Datalog.  Petablox uses the BDD-based Datalog
 solver <a href="http://bddbddb.sourceforge.net/">bddbddb</a> to run analyes written
-in Datalog.  Chapter <a href="datalog.html">*</a> describes all aspects of such analyses.
+in Datalog.  Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a> describes all aspects of such analyses.
