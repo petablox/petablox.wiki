@@ -1,5 +1,3 @@
-# Preface
-
 ## Organization of this Guide
 
 <p>Petablox is a program analysis platform that is both <i>stand-alone</i>, in that it
