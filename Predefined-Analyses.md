@@ -29,7 +29,7 @@ files publish the names and descriptions of all analyses that are predefined in
 Petablox, along with the inputs and outputs of each analysis.
 <p>The following command runs the analysis
 named <tt>&lt;ANALYSIS_NAME&gt;</tt> on the program specified by directory <tt>&lt;WORK_DIR&gt;</tt>
-(see Chapter <a href="setup.html">*</a> for how to setup a program):
+(see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a> for how to setup a program):
 <table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
     ><tbody><tr><td colspan="1" align="LEFT">
 
@@ -196,7 +196,7 @@ cannot distinguish between different elements of the same array; all array
 elements are modeled using a distinguished hypothetical instance field (that has
 index 0 in domain F).
 <p>The following command can be used to run this analysis on the program specified
-by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="setup.html">*</a> for how to setup a
+by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a> for how to setup a
 program):
 <table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
     ><tbody><tr><td colspan="1" align="LEFT">
@@ -278,7 +278,7 @@ to invoke.</b>
 
 <h3><a name="id5">Static Datarace Analysis</a></h3>
 <p>The following command can be used to run Petablox's static datarace analysis on the
-program specified by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="setup.html">*</a>
+program specified by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a>
 for how to setup a program):
 <table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
     ><tbody><tr><td colspan="1" align="LEFT">
@@ -305,7 +305,7 @@ abstract object.
 
 <h3><a name="id6">Static Deadlock Analysis</a></h3>
 <p>The following command can be used to run Petablox's static deadlock analysis on the
-program specified by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="setup.html">*</a>
+program specified by directory <tt>&lt;WORK_DIR&gt;</tt> (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a>
 for how to setup a program):
 <table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
     ><tbody><tr><td colspan="1" align="LEFT">
