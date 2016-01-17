@@ -39,8 +39,6 @@ specifying the method's name <tt>mname</tt>, the method's descriptor
 <tt>main:([Ljava/lang/String;)V@foo.bar.Main</tt>).
 <p>The format of the file specified by property <tt>petablox.reflect.file</tt>
 is of the form:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 # resolvedClsForNameSites
@@ -52,7 +50,6 @@ is of the form:
 # resolvedAryNewInstSites
 ...
 </pre>
-</td></tr></tbody></table>
 
 <p>where each of the above "<tt>...</tt>" is a list of zero or more lines, where
 each line is of the form
