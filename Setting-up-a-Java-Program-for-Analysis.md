@@ -1,7 +1,5 @@
 <p>This chapter describes how to setup a Java program for analysis using Petablox.
 Suppose the program has the following directory structure:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 example/
@@ -21,7 +19,6 @@ example/
             taz.jar
     petablox.properties
 </pre>
-</td></tr></tbody></table>
 
 <p>The above structure is typical: the program's Java source
 files are under <tt>src/</tt>, its class files are under <tt>classes/</tt>,
@@ -36,21 +33,16 @@ simplest approach, in which all properties of the program to be analyzed
 that might be needed by Petablox are defined in a file named <tt>petablox.properties</tt> 
 that is located in the top-level directory of the program (directory <tt>example/</tt> above).
 Then, Petablox can be applied to the program by running the following command:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; run
 </pre>
-</td></tr></tbody></table>
 
 <p>This command instructs Petablox to run in the directory denoted by <tt>&lt;WORK_DIR&gt;</tt>, where it searches for a file
 named <tt>petablox.properties</tt> and
 loads all properties defined in that file, if it exists.
 Thus, for the above program, <tt>&lt;WORK_DIR&gt;</tt> must be the absolute or relative path of the
 <tt>example/</tt> directory.  A sample <tt>petablox.properties</tt> file for the above program is as follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 petablox.main.class=foo.Main
@@ -60,7 +52,6 @@ petablox.run.ids=0,1
 petablox.args.0="-thread 1 -n 10"
 petablox.args.1="-thread 2 -n 50"
 </pre>
-</td></tr></tbody></table>
 
 <p>Each relative file/directory name in the value of any property
 defined in this file (e.g., the <tt>lib/src</tt> directory name in the value of
