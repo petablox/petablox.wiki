@@ -3,7 +3,7 @@
 * [Guide for End-Users](Guide-for-End-Users)
   * [What is Petablox?](What-is-Petablox%3F)
   * [Getting Started](Getting-Started)
-  * [Downloading Binaries](Downloading-Binaries)
+    * [Downloading Binaries](Downloading-Binaries)
     * [Downloading Source Code](Downloading-Source-Code)
     * [Compiling the Source Code](Compiling-the-Source-Code)
     * [Running Petablox](Running-Petablox)
