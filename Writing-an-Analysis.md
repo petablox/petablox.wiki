@@ -1,7 +1,7 @@
 <p>Petablox provides several <i>analysis templates</i>: classes containing boilerplate
 code that can be extended by users to rapidly prototype different kinds of
 analyses.  These classes are organized in the following hierarchy in package
-<a href="http://petablox.stanford.edu/javadoc/petablox/project/analyses/package-summary.html"><tt>petablox.project.analyses</tt></a>:
+<a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/analyses/package-summary.html"><tt>petablox.project.analyses</tt></a>:
 <pre>
 JavaAnalysis
     |
@@ -25,7 +25,7 @@ JavaAnalysis
 
 <h3><a name="sec:java">JavaAnalysis</a></h3>
 
-<p>Class <a href="http://petablox.stanford.edu/javadoc/petablox/project/analyses/JavaAnalysis.html"><tt>petablox.project.analyses.JavaAnalysis</tt></a>
+<p>Class <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/analyses/JavaAnalysis.html"><tt>petablox.project.analyses.JavaAnalysis</tt></a>
 is the most general template for writing an analysis.  An analysis can be
 created using this template by extending this class as follows:
 <table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
@@ -68,7 +68,7 @@ the path specified by property <tt>petablox.java.analysis.path</tt>.  This cause
 the analysis to be included in a Petablox project as a task that is represented
 as a separate object of class <tt>ExampleAnalysis</tt>.
 <p>The <tt>@Petablox</tt> annotation, defined in class
-<a href="http://petablox.stanford.edu/javadoc/petablox/project/Petablox.html"><tt>petablox.project.Petablox</tt></a>, specifies via fields
+<a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/Petablox.html"><tt>petablox.project.Petablox</tt></a>, specifies via fields
 the following aspects of the analysis:
 <ul><li>Field <tt>name</tt> specifies the name of the analysis (<tt>&lt;ANALYSIS_NAME&gt;</tt>).
 <li>Field <tt>consumes</tt> specifies the names of targets that are consumed by the
@@ -100,14 +100,14 @@ consumed/produced targets and/or the analysis code in the <tt>run()</tt> method.
 
 <h3><a name="id2">ProgramDom</a></h3>
 
-<p>Class <a href="http://petablox.stanford.edu/javadoc/petablox/project/analyses/ProgramDom.html"><tt>petablox.project.analyses.ProgramDom</tt></a>
+<p>Class <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/analyses/ProgramDom.html"><tt>petablox.project.analyses.ProgramDom</tt></a>
 is a template for writing a <i>program domain analysis</i>.
 A <i>program domain</i> represents an indexed set of values of a fixed
 kind, typically from the program being analyzed, such as the set of all methods
 in the program, the set of all fields in the program, etc.  Indices are 
 assigned starting from 0 and in the order in which values are added to the set.
 A program domain primarily serves as an input to Datalog analyses
-(see Section <a href="#sec:dlog">*</a>).  Thus, it is a kind of target (i.e.,
+(see Section [*](#sec:dlog).  Thus, it is a kind of target (i.e.,
 analysis result) in a Petablox project.  A common way to define a program domain
 is to create a program domain analysis by extending class <tt>ProgramDom</tt> as
 follows:
@@ -199,11 +199,11 @@ such as <tt>namesOfTypes</tt> and <tt>types</tt>) must now be provided in the
 
 <h3><a name="id3">ProgramRel</a></h3>
 
-<p>Class <a href="http://petablox.stanford.edu/javadoc/petablox/project/analyses/ProgramRel.html"><tt>petablox.project.analyses.ProgramRel</tt></a>
+<p>Class <a href="hhttps://github.com/petablox-project/petablox/tree/master/src/petablox/project/analyses/ProgramRel.html"><tt>petablox.project.analyses.ProgramRel</tt></a>
 is a template for writing a <i>program relation analysis</i>.
 A <i>program relation</i> represents a set of tuples over one or more fixed 
 program domains.  A program relation primarily serves as an input or output of
-Datalog analyses (see Section <a href="#sec:dlog">*</a>).  Thus, it is a kind of
+Datalog analyses (see Section [*](#sec:dlog).  Thus, it is a kind of
 target (i.e., analysis result) in a Petablox project.  A common way to define a
 program relation is to create a program domain analysis by extending class
 <tt>ProgramRel</tt> as follows:
@@ -307,9 +307,9 @@ selection, projection, etc.).
 CHA program relation above with <tt>&lt;DOM_LIST&gt;</tt> as "<tt>M0,T0,M1</tt>"  is
 "<tt>M0xM1_T0</tt>"; another example value is "<tt>M1_T0_M0</tt>".
 </ul>
-<p>Chapter <a href="datalog.html">*</a> describes how BDDs are represented
-(Section <a href="datalog.html#sec:bdd">*</a>) and how you can tune their size and the
-performance of operations on them (Section <a href="datalog.html#id2">*</a>).
+<p>Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a> describes how BDDs are represented
+(Section <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis#sec:bdd">*</a>) and how you can tune their size and the
+performance of operations on them (Section <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis#id2">*</a>).
 <p>It is a runtime error to explicitly specify any produced targets in the
 <tt>@Petablox</tt> annotation of a class extending <tt>ProgramRel</tt>.  If you wish to
 define an analysis that produces additional targets besides a program relation,
@@ -359,22 +359,22 @@ logic-programming language called Datalog.  A Datalog analysis is defined in a
 <ul><li>A set of <i>program domains</i> <tt>D1</tt>, ..., <tt>Dk</tt>.  A program domain is a
 set of values of a fixed kind.  Each program domain in a Petablox project is
 a target that is represented as a separate object of class <tt>ProgramDom</tt>
-(see Section <a href="#id2">*</a>).
+(see Section [*](#id2").
 <li>A set of <i>program relations</i>, including input relations <tt>I1</tt>, ..., <tt>In</tt>
 and output relations <tt>O1</tt>, ..., <tt>Om</tt>.  A program relation is a set of
 tuples over one or more fixed program domains <tt>D1</tt>, ..., <tt>Dk</tt>.  Each program
 relation in a Petablox project is a target that is represented as a separate object
-of class <tt>ProgramRel</tt> (see Section <a href="#id3">*</a>).
+of class <tt>ProgramRel</tt> (see Section [*](#id3).
 <li>A set of rules (constraints) <tt>R</tt> specifying how to compute the output
 relations from the input relations.
 </ul>
-An example such file is shown in Chapter <a href="datalog.html">*</a> which also
+An example such file is shown in Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a> which also
 explains all aspects of Datalog analyses.
 <p>To run the analysis, the <tt>.dlog</tt> file must occur in some element (directory
 or jar/zip file) of the path specified by property <tt>petablox.dlog.analysis.path</tt>.
  This causes the analysis to be included in a Petablox project as a task that is
 represented as a separate object of class
-<a href="http://petablox.stanford.edu/javadoc/petablox/project/analyses/DlogAnalysis.html"><tt>petablox.project.analyses.DlogAnalysis</tt></a>.
+<a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis/project/analyses/DlogAnalysis.html"><tt>petablox.project.analyses.DlogAnalysis</tt></a>.
 Note that, unlike class <tt>JavaAnalysis</tt>, users must not extend class
 <tt>DlogAnalysis</tt> but must instead define the analysis in a <tt>.dlog</tt> file.
 <p>The <tt>DlogAnalysis</tt> template can be viewed as providing the following
