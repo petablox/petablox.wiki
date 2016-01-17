@@ -1,7 +1,7 @@
 <p>This chapter describes all aspect of dynamic analysis in Petablox.  Section
-<a href="#id1">*</a> describes how to write a dynamic analysis, Section
-<a href="#id2">*</a> describes how to compile and run it, and Section
-<a href="#id3">*</a> describes common dynamic analysis events supported in
+[*](#id1) describes how to write a dynamic analysis, Section
+[*](#id2) describes how to compile and run it, and Section
+[*](#id3) describes common dynamic analysis events supported in
 Petablox.
 
 <h3><a name="id1">Writing a Dynamic Analysis</a></h3>
@@ -15,7 +15,7 @@ your dynamic analysis (i.e., the kind and format of events to be generated durin
 instrumented program's execution)
 plus each <tt>process&lt;event&gt;(&lt;args&gt;)</tt> method that corresponds to event <tt>&lt;event&gt;</tt>
 with format <tt>&lt;args&gt;</tt> enabled by the chosen instrumentation scheme.
-See Section <a href="#id3">*</a> for the kinds of supported events and their formats.
+See Section [*](#id3) for the kinds of supported events and their formats.
 <p>A sample such class <tt>MyDynamicAnalysis</tt> is shown below:
 <table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
     ><tbody><tr><td colspan="1" align="LEFT">
@@ -97,7 +97,7 @@ your dynamic program analysis, then you will need JDK 6 or higher, since this fu
 requires the <tt>java.lang.instrument</tt> API with class retransformation support (the latter
 support is available only in JDK 6 and higher).
 <p>You can change the default values of various properties for configuring your dynamic analysis;
-see Section <a href="properties.html#id4">*</a> and Section <a href="properties.html#id7">*</a> in Chapter <a href="properties.html">*</a>.
+see Section [*](properties.html#id4) and Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id7">*</a> in Chapter <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties">*</a>.
 For instance:
 <ul><li>You can set property <tt>petablox.scope.kind</tt> to <tt>dynamic</tt> so that the program scope
 is computed dynamically (i.e., by running the program) instead of statically.
