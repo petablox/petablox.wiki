@@ -1,5 +1,5 @@
 <p>This chapter describes how to download, install, and run Petablox.  Section [*](#id1) describes how to obtain pre-built
-binaries of Petablox.  Section [*](#id2) describes how to obtain the source code of Petablox and Section [*](#id3)explains how to build it.  Finally, Section [*](#id4) describes how to run Petablox.
+binaries of Petablox.  Section [*](#id2) describes how to obtain the source code of Petablox and Section [*](#id3) explains how to build it.  Finally, Section [*](#id4) describes how to run Petablox.
 
 <h3><a name="id1">Downloading Binaries</a></h3>
 
