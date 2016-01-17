@@ -20,4 +20,4 @@ different runs.
 <p>Petablox is intended to work on a variety of platforms, including Linux,
 Windows/Cygwin, and MacOS.  It is open-source software distributed under
 the <a href="http://www.opensource.org/licenses/bsd-license.php">New BSD License</a>.  Improvements by users are welcome and encouraged.  The project
-website is <a href="http://jpetablox.googlecode.com/">http://jpetablox.googlecode.com/</a>.
+website is <a href="https://github.com/petablox-project/petablox">https://github.com/petablox-project/petablox</a>.
