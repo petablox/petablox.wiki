@@ -1,46 +1,42 @@
 <p>This chapter describes how to run an analysis in Petablox.  Broadly, there are two
 kinds of analyses in Petablox: those written imperatively in Java and those written
 declaratively in Datalog. They are summarized in the following table:
-<table border=1 cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
+<table cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
 
 Kind:
-  </td><td colspan="1" align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>)
-  </td><td colspan="1" align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
-<tr><td colspan="1" align="LEFT">
+  </td><td  align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>)
+  </td><td  align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
+<tr><td  align="LEFT">
 Location:
-  </td><td colspan="1" align="CENTER"> <table><tbody><tr><td colspan="1" align="CENTER">
+  </td><td  align="CENTER"> <table><tbody><tr><td colspan="1" align="CENTER">
 
     a <tt>.class</tt> file in the path denoted by property </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 <tt>petablox.java.analysis.path</tt> compiled </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 from a <tt>@Petablox</tt>-annotated class implementing </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 interface <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a>
       </td></tr></tbody></table>
 
-  </td><td colspan="1" align="CENTER"> <table><tbody><tr><td colspan="1" align="CENTER">
-
+  </td><td  align="CENTER"> <table><tbody><tr><td align="CENTER">
       a <tt>.dlog</tt> file in the path denoted by property </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td align="CENTER">
 <tt>petablox.dlog.analysis.path</tt>
       </td></tr></tbody></table>
  </td></tr>
-<tr><td colspan="1" align="LEFT">
+<tr><td  align="LEFT">
 Name:
-  </td><td colspan="1" align="CENTER"> via stmt <code>name="&lt;NAME&gt;"</code> in <tt>@Petablox</tt> annotation
-  </td><td colspan="1" align="CENTER"> via line "<code># name=&lt;NAME&gt;</code>" in <tt>.dlog</tt> file </td></tr></tbody></table>
+  </td><td  align="CENTER"> via stmt <code>name="&lt;NAME&gt;"</code> in <tt>@Petablox</tt> annotation
+  </td><td  align="CENTER"> via line "<code># name=&lt;NAME&gt;</code>" in <tt>.dlog</tt> file </td></tr></tbody></table>
 
 <p>In its most general form, the command for running an analysis is as follows:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=&lt;ANALYSIS_NAME&gt; \
     -Dpetablox.dlog.analysis.path=&lt;DLOG_ANALYSIS_PATH&gt; \
     -Dpetablox.java.analysis.path=&lt;JAVA_ANALYSIS_PATH&gt; run
 </pre>
-</td></tr></tbody></table>
 
 <p>where:
 <ul><li><tt>&lt;WORK_DIR&gt;</tt> is a directory containing a file named
@@ -69,7 +65,7 @@ whether the analysis is written imperatively in Java or declaratively in
 Datalog, respectively.
 <p>Petablox provides shorthand ways for specifying analysis paths by means of the
 following six properties:
-<table border=1 cellpadding=10><tbody><tr><td colspan="1" align="CENTER">
+<table cellpadding=10><tbody><tr><td colspan="1" align="CENTER">
 
 Analysis Kind
   </td><td colspan="1" align="CENTER"> Predefined
@@ -128,13 +124,10 @@ this property must specify the name of the desired analysis <tt>Ai</tt>
 to run them.  The following simpler command that uses the default values for
 properties <tt>petablox.*.analysis.path</tt> suffices for users who only wish to run
 analyses predefined in Petablox:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=&lt;ANALYSIS_NAME&gt; run
 </pre>
-</td></tr></tbody></table>
 
 <p>Section <a href="https://github.com/petablox-project/petablox/wiki/Predefined-Analyses#id1">*</a> illustrates this command using an example
 predefined analysis in Petablox.
