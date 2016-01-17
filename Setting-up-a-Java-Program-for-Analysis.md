@@ -30,7 +30,7 @@ under <tt>lib/src/</tt> and <tt>lib/jar/</tt>, respectively.  The
 purpose of the <tt>chord.properties</tt> file is explained below.
 <p>The only way to specify inputs to Chord, including the program
 to be analyzed, is via system properties.
-Section <a href="properties.html#id1">*</a> describes various ways by which
+Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id1">*</a> describes various ways by which
 properties can be passed to Chord.  Here, we describe the
 simplest approach, in which all properties of the program to be analyzed
 that might be needed by Chord are defined in a file named <tt>chord.properties</tt> 
@@ -67,7 +67,7 @@ defined in this file (e.g., the <tt>lib/src</tt> directory name in the value of
 property <tt>chord.src.path</tt> above) is treated relative to the directory
 specified by property <tt>chord.work.dir</tt>, whose default value
 is the current directory.
-Section <a href="properties.html#id3">*</a> presents all program properties that are
+Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id3">*</a> presents all program properties that are
 recognized by Chord.  Here, we only describe those that are most commonly
 used, namely, those defined in the above sample properties file:
 <ul><li><tt>chord.main.class</tt> specifies the fully-qualified name of the main
@@ -91,6 +91,6 @@ above.
 <p>The above command does not do much beyond making Chord load the above
 properties file.  For Chord to do something interesting,
 additional properties must be set that specify the function(s)
-Chord must perform.  All functions are summarized in Section <a href="properties.html#id5">*</a>.
+Chord must perform.  All functions are summarized in Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id5">*</a>.
 The most common function is to run one or more analyses on the input program;
-it is described in Chapter <a href="running.html">*</a>.
+it is described in Chapter <a href="rhttps://github.com/petablox-project/petablox/wiki/Running-an-Analysis">*</a>.
