@@ -19,9 +19,9 @@ an option might be running the program and observing how reflection is resolved)
 program either if property <tt>petablox.build.scope</tt> is set to <tt>true</tt> or if some other task
 (e.g., a program analysis specified via property <tt>petablox.run.analyses</tt>) demands it.
 The following sections describe Petablox's analysis scope 
-computation in detail.  Section <a href="#id1">*</a> describes how to reuse the analysis scope
-computed in a previous run of Petablox for a given program.  Section <a href="#id2">*</a> describes
-Petablox's analysis scope construction algorithms.  Finally, Section <a href="#id6">*</a> describes how users
+computation in detail.  Section [*](#id1) describes how to reuse the analysis scope
+computed in a previous run of Petablox for a given program.  Section [*](#id2) describes
+Petablox's analysis scope construction algorithms.  Finally, Section [*](#id6) describes how users
 can exclude certain classes from the analysis scope.
 
 <h3><a name="id1">Scope Reuse</a></h3>
@@ -154,7 +154,7 @@ are included in the class hierarchy with the following exceptions:
 than one classpath element; in this case, all occurrences except the
 first are excluded.
 <li>Any class whose name's prefix is specified in the value of property
-<tt>petablox.scope.exclude</tt> (see Section <a href="#id6">*</a>).
+<tt>petablox.scope.exclude</tt> (see Section [*](#id6).
 <li>If property <tt>petablox.ch.kind</tt> has value <tt>dynamic</tt>, then
 Petablox runs the given program and observes the set of all classes the
 JVM loads; any class not in this set is excluded.
