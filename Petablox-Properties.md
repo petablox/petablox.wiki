@@ -1,7 +1,7 @@
 <p>The only way to specify inputs to Petablox is by means of system properties.  There
 is no command-line argument processing in Petablox and any command-line arguments
-are ignored.  Section <a href="#id1">*</a> explains how to set
-properties and Section <a href="#id2">*</a> explains the meaning of
+are ignored.  Section [*](#id1) explains how to set
+properties and Section [*](#id2) explains the meaning of
 properties recognized by Petablox.
 Notation <tt>[&lt;...&gt;]</tt> is used in this chapter to denote the value of the property named <tt>&lt;...&gt;</tt>.
 
@@ -29,7 +29,7 @@ ant -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; run
 Java program to be analyzed (e.g., property <tt>petablox.main.class</tt> specifying the
 name of that program's main class).
 Chapter <a href="https://github.com/petablox-project/petablox/wiki/Setting-up-a-Java-Program-for-Analysis">*</a> presents an example properties file 
-that defines the program properties that are most commonly used.  Section <a href="#id3">*</a>
+that defines the program properties that are most commonly used.  Section [*](#id3)
 presents all program properties that are recognized by Petablox. 
 <p>The default value of property <tt>petablox.props.file</tt> is <tt>[petablox.work.dir]/petablox.properties</tt>.
 Property <tt>petablox.work.dir</tt> specifies the directory in which Petablox must run; its default value
@@ -200,7 +200,7 @@ a line "<tt>&#35; name=...</tt>" in the <tt>.dlog</tt> file defining the analysi
 <b>Type:</b> string list  <br /><b>Description:</b> List of names of program relations whose contents must be printed to files <tt>[petablox.out.dir]/&lt;RELNAME&gt;.txt</tt> where
 <tt>&lt;RELNAME&gt;</tt> denotes the relation name. <br /><b>Default value:</b> <tt>""</tt> <br /><b>Note:</b> This functionality must be used with caution as certain program relations, albeit represented compactly as BDDs, may contain
  a large number (e.g., millions) of tuples, resulting in voluminous output when printed in explicit form to a text file.  See Section
- <a href="datalog.html#id2">*</a> for a more efficient way to query the contents of program relations (namely, by using the <tt>debug</tt>
+ <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis#id2">*</a> for a more efficient way to query the contents of program relations (namely, by using the <tt>debug</tt>
  target provided in file <tt>build.xml</tt> in Petablox's main directory).
 </p></div>
 <p><tt>petablox.print.project</tt>
@@ -285,7 +285,7 @@ Conventionally, it includes all user-defined Datalog analyses. <br /><b>Default 
 </p></div>
 <p><tt>petablox.max.cons.size</tt>
 <div class="quote"><p>
-<b>Type:</b> int <br /><b>Description:</b> Maximum number of bytes over which events generated during the execution of any constructor in the given program may span. <br /><b>Default value:</b> <tt>50000000</tt> <br /><b>Note:</b> This property is relevant only for dynamic analyses which want events of the form <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> <i>o</i> to be generated (see Section <a href="Dynamic-Analysis.html#id3">*</a>).  The problem with generating such events at run-time is that the ID <i>o</i> of the object freshly created by thread <i>t</i> at object allocation site <i>h</i> cannot be instrumented until the object is fully initialized (i.e., its constructor has finished executing).  Hence, Petablox first generates a "crude dynamic trace", which has events of the form <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> and <tt>AFT&#95;NEW</tt> <i>h</i> <i>t</i> <i>o</i> generated before and after the execution of the constructor, respectively.  A subsequent pass generates a "final dynamic trace", which replaces each <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> event by <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> <i>o</i>.  For this purpose, however, Petablox must buffer all events generated between the <tt>BEF&#95;NEW</tt> and <tt>AFT&#95;NEW</tt> events, and this property specifies the number of bytes over which these events may span.  If the actual number of bytes exceeds the value specified by this property (e.g., if the constructor throws an exception and the <tt>AFT&#95;NEW</tt> event is not generated at all), then Petablox simply generates event <tt>BEF&#95;NEW</tt> <i>h</i> <i>i</i> <i>0</i> (i.e., it treats the created object as having ID 0, which is the ID also used for <tt>null</tt>). 
+<b>Type:</b> int <br /><b>Description:</b> Maximum number of bytes over which events generated during the execution of any constructor in the given program may span. <br /><b>Default value:</b> <tt>50000000</tt> <br /><b>Note:</b> This property is relevant only for dynamic analyses which want events of the form <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> <i>o</i> to be generated (see Section <a href="https://github.com/petablox-project/petablox/wiki/Dynamic-Analysis#id3">*</a>).  The problem with generating such events at run-time is that the ID <i>o</i> of the object freshly created by thread <i>t</i> at object allocation site <i>h</i> cannot be instrumented until the object is fully initialized (i.e., its constructor has finished executing).  Hence, Petablox first generates a "crude dynamic trace", which has events of the form <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> and <tt>AFT&#95;NEW</tt> <i>h</i> <i>t</i> <i>o</i> generated before and after the execution of the constructor, respectively.  A subsequent pass generates a "final dynamic trace", which replaces each <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> event by <tt>BEF&#95;NEW</tt> <i>h</i> <i>t</i> <i>o</i>.  For this purpose, however, Petablox must buffer all events generated between the <tt>BEF&#95;NEW</tt> and <tt>AFT&#95;NEW</tt> events, and this property specifies the number of bytes over which these events may span.  If the actual number of bytes exceeds the value specified by this property (e.g., if the constructor throws an exception and the <tt>AFT&#95;NEW</tt> event is not generated at all), then Petablox simply generates event <tt>BEF&#95;NEW</tt> <i>h</i> <i>i</i> <i>0</i> (i.e., it treats the created object as having ID 0, which is the ID also used for <tt>null</tt>). 
 </p></div>
 
 <h4><a name="id8">Caching Properties</a></h4>
