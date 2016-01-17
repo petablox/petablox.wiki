@@ -17,21 +17,11 @@ you can download the sources (see Section [*](#id2)) and build them yourself (se
 
 <h3><a name="id2">Downloading Source Code</a></h3>
 
-<p>To obtain Petablox's source code, download and uncompress the following files:
-<ul><li>Mandatory: <a href="https://github.com/petablox-project/petablox/releases">Petablox Releases</a>,
-which contains Petablox's source code and jars of libraries used by Petablox.
-<li>Optional: file
-<a href="https://github.com/petablox-project">petablox-libsrc-2.0.tar.gz</a>, which contains the source code of libraries used
-by Petablox (e.g., Soot, javassist, bddbddb, etc.)
+<p>To obtain Petablox's source code, download and uncompress the following file:
+<ul><li><a href="https://github.com/petablox-project/petablox/releases">Petablox Releases</a>,
+which contains the Petablox's source code and a jar of libraries used by Petablox.
 </ul>
-<p>Alternatively, you can obtain the latest development snapshot from the SVN repository by running the following command:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
-
-<pre>
-svn checkout http://jpetablox.googlecode.com/svn/trunk/ petablox
-</pre>
-</td></tr></tbody></table>
+<p>Alternatively, you can obtain the latest development snapshot in <a href="https://github.com/petablox-project/petablox/tree/develop">this branch</a>.
 
 <p>Instead of checking out the entire <tt>trunk/</tt>, which contains several sub-directories, you can check out specific sub-directories:
 <ul><li><tt>main/</tt> contains Petablox's source code and jars of libraries used by Petablox.
@@ -39,7 +29,7 @@ svn checkout http://jpetablox.googlecode.com/svn/trunk/ petablox
 <li><tt>test/</tt> contains Petablox's regression tests.a
 <li>many more; these might eventually move under <tt>main/</tt>.
 </ul>
-<p>Files <tt>petablox-2.0-src.tar.gz</tt> and <tt>petablox-2.0-libsrc.tar.gz</tt> mentioned above are essentially stable releases of the <tt>main/</tt> and
+<p>Files in the <tt>Petablox Releases</tt> section mentioned above are essentially stable releases of the <tt>main/</tt> and
 <tt>libsrc/</tt> directories, respectively.
 
 <h3><a name="id3">Compiling the Source Code</a></h3>
