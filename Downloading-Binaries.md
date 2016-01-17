@@ -1,9 +1,8 @@
-<p>This chapter describes how to download, install, and run Petablox.  Section [*](#id1) describes how to obtain pre-built
-binaries of Petablox.  Section [*](#id2) describes how to obtain the source code of Petablox and Section [*](#id3) explains how to build it.  Finally, Section [*](#id4) describes how to run Petablox.
+<p>This chapter describes how to download, install, and run Petablox.  Section [*](#id1) describes how to obtain pre-built binaries of Petablox.  Section [*](#id2) describes how to obtain the source code of Petablox and Section [*](#id3) explains how to build it.  Finally, Section [*](#id4) describes how to run Petablox.
 
 <h3><a name="id1">Downloading Binaries</a></h3>
 
-<p>To obtain Petablox's pre-built binaries, download and uncompress file (http://jpetablox.googlecode.com/files/petablox-bin-2.0.tar.gz">petablox-bin-2.0.tar.gz</a>.
+<p>To obtain Petablox's pre-built binaries, download and uncompress file in the <a href="https://github.com/petablox-project/petablox/releases">Releases</a> page of Petablox repository.
 It includes the following files:
 <ol><li><tt>petablox.jar</tt>, which contains the class files of Petablox and of libraries used by Petablox.
 <li><tt>libbuddy.so</tt>, <tt>buddy.dll</tt>, and <tt>libbuddy.dylib</tt>: you can keep one of these files depending upon whether you intend to run
@@ -14,7 +13,7 @@ runs dynamic analyses.
 </ol>
 <p>Novice users can ignore items (2) and (3) until they become more familiar with Petablox.  The binaries mentioned in items (2) and (3) might not
 be compatible with your machine, in which case you can either forgo using them (with hardly any noticeable difference in functionality), or
-you can download the sources (see Section [*](#id2) and build them yourself (see Section [*](#id3).
+you can download the sources (see Section [*](#id2)) and build them yourself (see Section [*](#id3)).
 
 <h3><a name="id2">Downloading Source Code</a></h3>
 
@@ -46,9 +45,9 @@ svn checkout http://jpetablox.googlecode.com/svn/trunk/ petablox
 <h3><a name="id3">Compiling the Source Code</a></h3>
 
 <p>Compiling Petablox's source code requires the following software:
-<ul><li>JVM for Java 5 or higher, e.g. (http://www.ibm.com/developerworks/java/jdk/">IBM J9</a> or
-(http://www.oracle.com/technetwork/java/javase/downloads/index.html">Oracle HotSpot</a>.
-<li>(http://ant.apache.org/">Apache Ant</a>, a Java build tool.
+<ul><li>JVM for Java 5 or higher, e.g. <a href="http://www.ibm.com/developerworks/java/jdk/">IBM J9</a> or
+<a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">Oracle HotSpot</a>.
+<li><a href="http://ant.apache.org/">Apache Ant</a>, a Java build tool.
 </ul>
 <p>Petablox's main directory contains a file named <tt>build.xml</tt> which is interpreted by Apache Ant.  To see the various possible targets, simply
 run command "<tt>ant</tt>" in that directory.
@@ -101,5 +100,5 @@ for brevity.
 <p>Each "<tt>-D&lt;key&gt;=&lt;val&gt;</tt>" argument in either of the above commands sets the
 system property named <tt>&lt;key&gt;</tt> to the value denoted by <tt>&lt;val&gt;</tt>.  The
 only way to specify inputs to Petablox is via system properties; there is no
-command-line argument processing.  Chapter (properties.html" describes all
+command-line argument processing.  Chapter <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties">*</a> describes all
 system properties recognized by Petablox.
