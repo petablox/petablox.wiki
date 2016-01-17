@@ -63,25 +63,19 @@ value of both these properties is <tt>false</tt>.  If you set either of them to 
 equivalent commands to run Petablox.
 <p>One command, which is available in the source and binary installations of
 Petablox, is:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 java -cp &lt;CHORD_MAIN_DIR&gt;/petablox.jar -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; petablox.project.Boot
 </pre>
-</td></tr></tbody></table>
 
 <p>where <tt>&lt;CHORD_MAIN_DIR&gt;</tt> denotes the directory containing file <tt>petablox.jar</tt>; that directory is also expected
 to contain any shared libraries in Petablox's installation (e.g., <tt>libbuddy.so</tt> and <tt>libpetablox_instr_agent.so</tt>).
 <p>The alternate command, which is available only in the source installation of
 Petablox, is:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 ant -f &lt;CHORD_MAIN_DIR&gt;/build.xml -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; run
 </pre>
-</td></tr></tbody></table>
 
 <p>This command requires Apache Ant (a Java build tool) to be installed on your
 machine.  This command is used throughout this guide.  Also, the
