@@ -65,7 +65,7 @@ whether the analysis is written imperatively in Java or declaratively in
 Datalog, respectively.
 <p>Petablox provides shorthand ways for specifying analysis paths by means of the
 following six properties:
-<table border=1 cellpadding=10><tbody><tr><td  align="CENTER">
+<table border=1><tbody><tr><td  align="CENTER">
 
 Analysis Kind
   </td><td  align="CENTER"> Predefined
@@ -73,14 +73,14 @@ Analysis Kind
   </td><td  align="CENTER"> All </td></tr>
 <tr><td  align="CENTER">
 imperative
-  </td><td  align="LEFT"> <tt>petablox.std.java.</tt><tt>analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.ext.java.</tt><tt>analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.java.</tt><tt>analysis.path</tt> </td></tr>
+  </td><td  align="LEFT"> <tt>petablox.std.java.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.ext.java.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.java.analysis.path</tt> </td></tr>
 <tr><td  align="CENTER">
 declarative
-  </td><td  align="LEFT"> <tt>petablox.std.dlog.</tt><tt>analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.ext.dlog.</tt><tt>analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.dlog.</tt><tt>analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.std.dlog.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.ext.dlog.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.dlog.analysis.path</tt>
 </td></tr></tbody></table>
 
 <p>The paths specified by the <tt>petablox.std.*.analysis.path</tt> properties
