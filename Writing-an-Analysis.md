@@ -344,7 +344,7 @@ logic-programming language called Datalog.  A Datalog analysis is defined in a
 set of values of a fixed kind.  Each program domain in a Petablox project is
 a target that is represented as a separate object of class <tt>ProgramDom</tt>
 (see Section <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis#id2">*</a>).
-<li>A set of <i>program relati## ## # ## # ### ons</i>, including input relations <tt>I1</tt>, ..., <tt>In</tt>
+<li>A set of <i>program relations</i>, including input relations <tt>I1</tt>, ..., <tt>In</tt>
 and output relations <tt>O1</tt>, ..., <tt>Om</tt>.  A program relation is a set of
 tuples over one or more fixed program domains <tt>D1</tt>, ..., <tt>Dk</tt>.  Each program
 relation in a Petablox project is a target that is represented as a separate object
