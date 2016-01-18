@@ -42,7 +42,8 @@ ant -Dpetablox.work.dir=&lt;WORK_DIR&gt; -Dpetablox.run.analyses=cipa-0cfa-dlog 
 which is defined in file <tt>main/src/petablox/analyses/alias/cipa_0cfa.dlog</tt>.
 <p>The output of the above command is of the form:
 
-<font size="-1"><pre>
+<font size="-1">
+<pre>
 Buildfile: build.xml
 
 run:
@@ -120,7 +121,8 @@ by users.  For the above example, this directory is
 <tt>petablox.verbose</tt>, whose default value is 1.  At verbosity level 0, the above
 command produces less voluminous output of the form:
 
-<font size="-1"><pre>
+<font size="-1">
+<pre>
 Buildfile: build.xml
 
 run:
