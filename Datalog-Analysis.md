@@ -14,9 +14,6 @@ specifying how to compute the output relations from the input relations.  It can
 be defined in any file with suffix <tt>.dlog</tt> in any directory in the path
 specified by property <tt>petablox.dlog.analysis.path</tt>.  An example Datalog
 analysis is shown below:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
-
 <font size="-1"><pre>
     # name=datarace-dlog
 
@@ -47,7 +44,6 @@ analysis is shown below:
         alias(e1,e2), escape(e1), escape(e2), unguarded(t1,e1,t2,e2).
 </pre>
 </font>
-</td></tr></tbody></table>
 
 <p>Any line that begins with a "<tt>&#35;</tt>" is regarded a comment, except a
 line of the form "<tt># name=&lt;ANALYSIS_NAME&gt;</tt>", which specifies the name
@@ -100,14 +96,9 @@ in Petablox.  See Chapter <a href="https://github.com/petablox-project/petablox/
 performance of bddbddb, the Datalog solver used by Petablox, often
 by several orders of magnitude.
 Try these tricks by running the following command:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
-
 <pre>
 ant -Ddlog.file=&lt;FILE&gt; -Dwork.dir=&lt;DIR&gt; solve
 </pre>
-</td></tr></tbody></table>
-
 <p>where <tt>&lt;FILE&gt;</tt> is the file defining the Datalog analysis
 to be tuned, and <tt>&lt;DIR&gt;</tt> is the directory containing the
 program domains (<tt>*.dom</tt> files) and program relations (<tt>*.bdd</tt> files)
@@ -140,9 +131,6 @@ time to solve (they will be at the bottom of the list).  Assuming you
 removed the problem of rules getting "stuck", the rules will roughly
 be in the order of the number of times they were applied.  Here is an
 example:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
-
 <pre>
 OUT&gt; Rule VH(u:V0,h:H0) :- VV(u:V0,v:V1), VH(v:V1,h:H0), VHfilter
 (u:V0,h:H0).
@@ -154,7 +142,6 @@ OUT&gt;    Updates: 5031
 OUT&gt;    Time: 6972 ms
 OUT&gt;    Longest Iteration: 0 (0 ms)
 </pre>
-</td></tr></tbody></table>
 
 <p>Notice that the second rule was applied 5031 times whereas the first
 was applied 2871 times.  More importantly, the second rule took 6972
@@ -224,8 +211,6 @@ For instance, the BDD variable order corresponding to the declared domain order 
 "70,108,69,107,68,106,67,105,66,65,64,63".
 <p>Each BDD variable is at a unique "level" which is its 0-based position in the BDD variable order in the underlying BDD factory.
 <p>We will next illustrate the format of a BDD stored on disk (in a .bdd file) using the following example:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 # V0:16 H0:12
@@ -243,7 +228,6 @@ For instance, the BDD variable order corresponding to the declared domain order 
 349138 85 0 349123
 ...
 </pre>
-</td></tr></tbody></table>
 
 <p>The first comment line indicates the domains in the relation (in the above case, <tt>V0</tt> and <tt>H0</tt>,
 represented using 16 and 12 unique BDD variables, respectively).
