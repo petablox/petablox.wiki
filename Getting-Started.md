@@ -17,19 +17,13 @@ you can download the sources (see Section [*](#id2)) and build them yourself (se
 
 <h3><a name="id2">Downloading Source Code</a></h3>
 
-<p>To obtain Petablox's source code, download and uncompress the following file:
-<ul><li><a href="https://github.com/petablox-project/petablox/releases">Petablox Releases</a>,
-which contains the Petablox's source code and a jar of libraries used by Petablox.
+<p>To obtain Petablox's source code:
+<ul><li> Download and uncompress the file found in the <a href="https://github.com/petablox-project/petablox/releases">Petablox Releases</a> page, which contains Petablox's source code and a jar of libraries used by Petablox.
+<li>The source code of libraries used by Petablox (e.g., joeq, javassist, bddbddb, etc.) is found in the <tt>libsrc/</tt> folder.
 </ul>
-<p>Alternatively, you can obtain the latest development snapshot in <a href="https://github.com/petablox-project/petablox/tree/develop">this branch</a>.
+<p>Alternatively, you can obtain the latest development snapshot <a href="https://github.com/petablox-project/petablox/tree/develop">here</a>.
 
-<p>Instead of checking out the entire <tt>trunk/</tt>, which contains several sub-directories, you can check out specific sub-directories:
-<ul><li><tt>main/</tt> contains Petablox's source code and jars of libraries used by Petablox.
-<li><tt>libsrc/</tt> contains the source code of libraries used by Petablox (e.g., Soot, javassist, bddbddb, etc.).
-<li><tt>test/</tt> contains Petablox's regression tests.a
-<li>many more; these might eventually move under <tt>main/</tt>.
-</ul>
-<p>Files in the <tt>Petablox Releases</tt> section mentioned above are essentially stable releases of the <tt>main/</tt> and
+<p>Files in the <tt>Petablox Releases</tt> section are essentially stable releases of the <tt>main/</tt> and
 <tt>libsrc/</tt> directories, respectively.
 
 <h3><a name="id3">Compiling the Source Code</a></h3>
@@ -46,9 +40,9 @@ files in <tt>classes/</tt>, as well as build a jar file <tt>petablox.jar</tt> th
 libraries that are used by Petablox and are provided under <tt>lib/</tt> (e.g., <tt>Soot.jar</tt>, <tt>javassist.jar</tt>, <tt>bddbddb.jar</tt>, etc.).
 Additionally:
 <ul><li><p>If system property <tt>petablox.use.buddy</tt> is set to <tt>true</tt>, then the C source code of BDD library
-(http://buddy.sourceforge.net/">BuDDy</a> from directory <tt>bdd/</tt> will be compiled to a shared library named (<tt>libbuddy.so</tt> on
+<a href="http://buddy.sourceforge.net/">BuDDy</a> from directory <tt>bdd/</tt> will be compiled to a shared library named (<tt>libbuddy.so</tt> on
 Linux, <tt>buddy.dll</tt> on Windows, and <tt>libbuddy.dylib</tt> on MacOS; this library is used by BDD-based Datalog solver
-(http://bddbddb.sourceforge.net/">bddbddb</a> in Petablox for running analyses written in Datalog.
+<a href="http://bddbddb.sourceforge.net/">bddbddb</a> in Petablox for running analyses written in Datalog.
 <li><p>If system property <tt>petablox.use.jvmti</tt> is set to <tt>true</tt>, then the C++ source code of the JVMTI-based bytecode instrumentation agent
 from directory <tt>agent/</tt> will be compiled to a shared library named <tt>libpetablox_instr_agent.so</tt> on all architectures; this agent is
 used in Petablox for computing analysis scope dynamically and for running dynamic analyses.
