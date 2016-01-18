@@ -29,38 +29,38 @@ We next explain how Petablox builds a classic project
 There are two kinds of tasks corresponding to the two broad kinds of analyses in
 Petablox: those written imperatively in Java and those written declaratively in
 Datalog.  They are summarized in the following table:
-<table border=1 cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
+<table border=1 cellpadding=10><tbody><tr><td  align="LEFT">
 
-Kind: </td><td colspan="1" align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>) </td><td colspan="1" align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
-<tr><td colspan="1" align="LEFT">
-Location: </td><td colspan="1" align="CENTER">
-  <table><tbody><tr><td colspan="1" align="CENTER">
+Kind: </td><td  align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>) </td><td  align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
+<tr><td  align="LEFT">
+Location: </td><td  align="CENTER">
+  <table><tbody><tr><td  align="CENTER">
 
   a <tt>.class</tt> file in the path denoted by property </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 <tt>petablox.java.analysis.path</tt> compiled </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 from a <tt>@Petablox</tt>-annotated class implementing </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 interface <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a> 
   </td></tr></tbody></table>
- </td><td colspan="1" align="CENTER">
-  <table><tbody><tr><td colspan="1" align="CENTER">
+ </td><td  align="CENTER">
+  <table><tbody><tr><td  align="CENTER">
 
   a <tt>.dlog</tt> file in the path denoted by property </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 <tt>petablox.dlog.analysis.path</tt>
   </td></tr></tbody></table>
  </td></tr>
-<tr><td colspan="1" align="LEFT">
-Name: </td><td colspan="1" align="CENTER"> via stmt <code>name="&lt;NAME&gt;"</code> in <tt>@Petablox</tt> annotation </td><td colspan="1" align="CENTER"> via line "<code># name=&lt;NAME&gt;</code>" in <tt>.dlog</tt> file </td></tr>
-<tr><td colspan="1" align="LEFT">
-Form: </td><td colspan="1" align="CENTER">
-  an instance of the <tt>@Petablox</tt>-annotated class </td><td colspan="1" align="CENTER">
-  <table><tbody><tr><td colspan="1" align="CENTER">
+<tr><td  align="LEFT">
+Name: </td><td  align="CENTER"> via stmt <code>name="&lt;NAME&gt;"</code> in <tt>@Petablox</tt> annotation </td><td  align="CENTER"> via line "<code># name=&lt;NAME&gt;</code>" in <tt>.dlog</tt> file </td></tr>
+<tr><td  align="LEFT">
+Form: </td><td  align="CENTER">
+  an instance of the <tt>@Petablox</tt>-annotated class </td><td  align="CENTER">
+  <table><tbody><tr><td  align="CENTER">
 
   an instance of class </td></tr>
-<tr><td colspan="1" align="CENTER">
+<tr><td  align="CENTER">
 <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/analyses/DlogAnalysis.html"><tt>petablox.project.analyses.DlogAnalysis</tt></a>
   </td></tr></tbody></table>
 
@@ -89,8 +89,6 @@ nodes are all tasks and targets computed as above, and:
 </ul>
 <p>We next present an example project to illustrate various concepts in the rest of
 this chapter:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <pre>
 {} T1 { R1 }
@@ -98,7 +96,6 @@ this chapter:
 { R4} T3 { R2 }
 { R1, R2 } T4 { R3, R4 }
 </pre>
-</td></tr></tbody></table>
  
 <p>The set of tasks in this project is &#123; <tt>T1</tt>, <tt>T2</tt>, <tt>T3</tt>, <tt>T4</tt> &#125;
 and the set of targets in the project is &#123; <tt>R1</tt>, <tt>R2</tt>, <tt>R3</tt>, <tt>R4</tt> &#125;.
@@ -110,28 +107,28 @@ Class <a href="https://github.com/petablox-project/petablox/tree/master/src/peta
 provides a rich API (in the form of public instance methods) for accessing tasks
 and targets in the project, for running tasks, and for resetting tasks and
 targets.  The most commonly used methods are as follows:
-<table border=1 cellpadding=10><tbody><tr><td colspan="1" align="LEFT">
+<table border=1 cellpadding=10><tbody><tr><td  align="LEFT">
 
-<code>ITask getTask(String name)</code> </td><td colspan="1" align="LEFT"> Representation of the task named <tt>name</tt>. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>Object getTrgt(String name)</code> </td><td colspan="1" align="LEFT"> Representation of the target named <tt>name</tt>. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>ITask runTask(String name)</code> </td><td colspan="1" align="LEFT"> Execute the task named <tt>name</tt>. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>boolean isTaskDone(String name)</code> </td><td colspan="1" align="LEFT"> Whether task named <tt>name</tt> has alread been executed. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>boolean isTrgtDone(String name)</code> </td><td colspan="1" align="LEFT"> Whether target named <tt>name</tt> has already been computed. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>void setTaskDone(String name)</code> </td><td colspan="1" align="LEFT"> Force task named <tt>name</tt> to not be executed
+<code>ITask getTask(String name)</code> </td><td  align="LEFT"> Representation of the task named <tt>name</tt>. </td></tr>
+<tr><td  align="LEFT">
+<code>Object getTrgt(String name)</code> </td><td  align="LEFT"> Representation of the target named <tt>name</tt>. </td></tr>
+<tr><td  align="LEFT">
+<code>ITask runTask(String name)</code> </td><td  align="LEFT"> Execute the task named <tt>name</tt>. </td></tr>
+<tr><td  align="LEFT">
+<code>boolean isTaskDone(String name)</code> </td><td  align="LEFT"> Whether task named <tt>name</tt> has alread been executed. </td></tr>
+<tr><td  align="LEFT">
+<code>boolean isTrgtDone(String name)</code> </td><td  align="LEFT"> Whether target named <tt>name</tt> has already been computed. </td></tr>
+<tr><td  align="LEFT">
+<code>void setTaskDone(String name)</code> </td><td  align="LEFT"> Force task named <tt>name</tt> to not be executed
 the next time it is demanded. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>void setTrgtDone(String name)</code> </td><td colspan="1" align="LEFT"> Force target named <tt>name</tt> to
+<tr><td  align="LEFT">
+<code>void setTrgtDone(String name)</code> </td><td  align="LEFT"> Force target named <tt>name</tt> to
 not be computed the next time it is demanded.  </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>void resetTaskDone(String name)</code> </td><td colspan="1" align="LEFT"> Force task named <tt>name</tt> to be executed
+<tr><td  align="LEFT">
+<code>void resetTaskDone(String name)</code> </td><td  align="LEFT"> Force task named <tt>name</tt> to be executed
 the next time it is demanded. </td></tr>
-<tr><td colspan="1" align="LEFT">
-<code>void resetTrgtDone(String name)</code> </td><td colspan="1" align="LEFT"> Force target named <tt>name</tt> to
+<tr><td  align="LEFT">
+<code>void resetTrgtDone(String name)</code> </td><td  align="LEFT"> Force target named <tt>name</tt> to
 be computed the next time it is demanded.  </td></tr></tbody></table>
 
 <p>We next explain the above methods.
