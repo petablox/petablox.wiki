@@ -73,25 +73,25 @@ Analysis Kind
   </td><td  align="CENTER"> All </td></tr>
 <tr><td  align="CENTER">
 imperative
-  </td><td  align="LEFT"> <tt>petablox.std.java.analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.ext.java.analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.java.analysis.path</tt> </td></tr>
+  </td><td  align="LEFT"> <tt>petablox.std.java. analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.ext.java. analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.java. analysis.path</tt> </td></tr>
 <tr><td  align="CENTER">
 declarative
-  </td><td  align="LEFT"> <tt>petablox.std.dlog.analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.ext.dlog.analysis.path</tt>
-  </td><td  align="LEFT"> <tt>petablox.dlog.analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.std.dlog. analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.ext.dlog. analysis.path</tt>
+  </td><td  align="LEFT"> <tt>petablox.dlog. analysis.path</tt>
 </td></tr></tbody></table>
 
-<p>The paths specified by the <tt>petablox.std.*.analysis.path</tt> properties
+<p>The paths specified by the <tt>petablox.std.\*.analysis.path</tt> properties
 conventionally include all "standard" analyses: analyses that are predefined
 in Petablox.  The default value of each of these properties is the absolute path
 of file <tt>petablox.jar</tt>.  Normally, users must not change the value of these
 properties.
-<p>The paths specified by the <tt>petablox.ext.*.analysis.path</tt> properties
+<p>The paths specified by the <tt>petablox.ext.\*.analysis.path</tt> properties
 conventionally include all "external" analyses: analyses that are written by
 users.  The default value of each of these properties is the empty path.
-<p>The paths specified by the <tt>petablox.*.analysis.path</tt> properties include
+<p>The paths specified by the <tt>petablox.\*.analysis.path</tt> properties include
 <i>all</i> analyses: both standard and external ones.  The default value of each
 of these properties is simply the concatenation of the values of the
 corresponding two properties above that specify the paths of standard and
@@ -108,13 +108,13 @@ is declared as produced by multiple included analyses.
 </ul>
 <p>To fix the error resulting from the "missing analysis" case in both the above
 scenarios, simply include the missing analysis in the path specified by
-properties <tt>petablox.*.analysis.path</tt>.
+properties <tt>petablox.\*.analysis.path</tt>.
 <p>To fix the error resulting from the "ambiguous analysis" case in both the
 above scenarios, the names <tt>A1</tt>, ..., <tt>An</tt> of all analyses that were
 involved in the ambiguity are provided in the error report.  Suppose <tt>Ai</tt>
 is the desired analysis from this set.  Then, one way to fix the error is to
 exclude all analyses in that set except analysis <tt>Ai</tt> from the path
-specified by properties <tt>petablox.*.analysis.path</tt>.  A better way is to
+specified by properties <tt>petablox.\*.analysis.path</tt>.  A better way is to
 specify the names of <i>multiple</i> analyses in the value of property
 <tt>petablox.run.analyses</tt> (recall that this property allows a comma-separated
 list of names of analyses to be run in order).  Specifically, the value of
@@ -122,7 +122,7 @@ this property must specify the name of the desired analysis <tt>Ai</tt>
 <i>before</i> the name of the analysis that caused the ambiguity error.
 <p>The above command is for users who have defined their own analyses and wish
 to run them.  The following simpler command that uses the default values for
-properties <tt>petablox.*.analysis.path</tt> suffices for users who only wish to run
+properties <tt>petablox.\*.analysis.path</tt> suffices for users who only wish to run
 analyses predefined in Petablox:
 
 <pre>
