@@ -2,7 +2,7 @@
 logic-programming language called Datalog.  This chapter describes all aspects
 of Datalog analyses in Petablox.  Section [*](#id1) explains how to
 write and run a Datalog analysis.  Section [*](#id2) explains how
-to tune its performance.  Finally, Section [*](#sec:bdd) explains the
+to tune its performance.  Finally, Section [*](#bdd) explains the
 representation of BDDs (Binary Decision Diagrams) which are a data structure
 central to executing Datalog analyses.
 
@@ -14,7 +14,8 @@ specifying how to compute the output relations from the input relations.  It can
 be defined in any file with suffix <tt>.dlog</tt> in any directory in the path
 specified by property <tt>petablox.dlog.analysis.path</tt>.  An example Datalog
 analysis is shown below:
-<font size="-1"><pre>
+<font size="-1">
+<pre>
     # name=datarace-dlog
 
     # Program domains
@@ -50,7 +51,7 @@ line of the form "<tt># name=&lt;ANALYSIS_NAME&gt;</tt>", which specifies the na
 <tt>&lt;ANALYSIS_NAME&gt;</tt> of the Datalog analysis.
 Each Datalog analysis is expected to have exactly one such line.
 The above Datalog analysis is named <tt>datarace-dlog</tt>.
-<p>The "<tt>.include "&lt;DOM_NAME&gt;.dom"</tt>" lines specify each domain named
+<p>The <tt>.include "&lt;DOM_NAME&gt;.dom"</tt> lines specify each domain named
 <tt>&lt;DOM_NAME&gt;</tt> that is needed by the Datalog analysis, i.e., each domain over which
 any relation that is input/output by the Datalog analysis is defined. 
 The declaration of each such relation specifies the relation's schema:
@@ -67,16 +68,16 @@ on the order of these BDD variables.
 The "<tt>.bddvarorder &lt;BDD_VAR_ORDER&gt;</tt>" line in the Datalog analysis enables the Datalog
 analysis writer to specify this order.
 It must list all domains along with their numerical suffixes, separated
-by `<tt>&#95;</tt>' or `<tt>x</tt>'.
-Using a `<tt>&#95;</tt>' between two domains, such as <tt>T0&#95;T1</tt>, means that the BDD variables assigned
+by <tt>&#95;</tt> or <tt>x</tt>.
+Using a <tt>&#95;</tt> between two domains, such as <tt>T0&#95;T1</tt>, means that the BDD variables assigned
 to domain <tt>T0</tt> precede those assigned to domain <tt>T1</tt> in the BDD variable
 order for this Datalog analysis.
-Using a `<tt>x</tt>' between two domains, such as <tt>E0xE1</tt>, means that the
+Using a <tt>x</tt> between two domains, such as <tt>E0xE1</tt>, means that the
 BDD variables assigned to domains <tt>E0</tt> and <tt>E1</tt>
 will be interleaved in the BDD variable order for this Datalog analysis.
-See Section [*](#sec:bdd) for more details on BDD representations.
+See Section [*]("#bdd") for more details on BDD representations.
 <p>Each Datalog analysis rule is a Horn clause of the form
-"<tt>R(t) :- R1(t1), ..., Rn(tn)</tt>"
+<tt>R(t) :- R1(t1), ..., Rn(tn)</tt>
 meaning that if relations <tt>R1</tt>, ..., <tt>Rn</tt> contain tuples <tt>t1</tt>, ..., <tt>tn</tt>
 respectively, then relation <tt>R</tt> contains tuple <tt>t</tt>.
 A backslash may be used at the end of a line to break long rules for readability.
@@ -117,7 +118,7 @@ relations you have on the RHS of a rule the slower it generally takes to solve
 that rule).
 <li>Change the relative order of the domains of those
 relations in the BDD variable order
-(note that you can use either `&#95;' or `x' between a pair of domains).
+(note that you can use either '&#95;' or 'x' between a pair of domains).
 </ul>
 <li><p>Once you have ensured that none of the rules is getting "stuck",
 you will notice that some rules are applied too many times, and so
@@ -194,17 +195,17 @@ is as far as I could get--more complicated summary-based algorithms are
 best written in Java itself instead of Datalog.
 </ol>
 
-<h3><a name="sec:bdd">BDD Representation</a></h3>
+<h3><a name="bdd">BDD Representation</a></h3>
 
 <p>Each domain containing N elements is assigned log2(N) BDD variables in the underlying BDD factory with contiguous IDs.
 For instance,
 domain <tt>F0</tt> containing [128..256) elements will be assigned 8 variables with IDs (say) 63,64,65,66,67,68,69,70 and
 domain <tt>Z0</tt> containing [8..16) elements will be assigned 4 variables with IDs (say) 105,106,107,108.
-<p>If two domains are uninterleaved in the declared domain order in a Datalog program (i.e., `<tt>&#95;</tt>' is used instead of `<tt>x</tt>' between them),
+<p>If two domains are uninterleaved in the declared domain order in a Datalog program (i.e., <tt>&#95;</tt> is used instead of <tt>x</tt> between them),
 then the BDD variables assigned to those domains are ordered in reverse order in the underlying BDD factory.
 For instance, the BDD variable order corresponding to the declared domain order <tt>F0&#95;Z0</tt> is (in level2var format)
 "70,69,68,67,66,65,64,63,108,107,106,105".
-<p>If two domains are interleaved in the declared domain order in a Datalog program (i.e., `<tt>x</tt>' is used instead of `<tt>&#95;</tt>' between them),
+<p>If two domains are interleaved in the declared domain order in a Datalog program (i.e., <tt>x</tt> is used instead of <tt>&#95;</tt> between them),
 then the BDD variables assigned to those domains are still ordered in reverse order of IDs in the underlying BDD factory,
 but they are also interleaved.
 For instance, the BDD variable order corresponding to the declared domain order <tt>F0xZ0</tt> is (in level2var format)
