@@ -61,7 +61,7 @@ Form: </td><td  align="CENTER">
 
   an instance of class </td></tr>
 <tr><td  align="CENTER">
-<a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/analyses/DlogAnalysis.html"><tt>petablox.project.analyses.DlogAnalysis</tt></a>
+<a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/analyses/DlogAnalysis.html"><tt>petablox.project.analyses. DlogAnalysis</tt></a>
   </td></tr></tbody></table>
 
 </td></tr></tbody></table>
