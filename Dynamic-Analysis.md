@@ -17,8 +17,6 @@ plus each <tt>process&lt;event&gt;(&lt;args&gt;)</tt> method that corresponds to
 with format <tt>&lt;args&gt;</tt> enabled by the chosen instrumentation scheme.
 See Section [*](#id3) for the kinds of supported events and their formats.
 <p>A sample such class <tt>MyDynamicAnalysis</tt> is shown below:
-<table border=1 frame=box rules=none cellpadding=8 bgcolor=CCFFFF width=100%
-    ><tbody><tr><td colspan="1" align="LEFT">
 
 <font size="-1"><pre>
     import petablox.project.Petablox;
@@ -73,8 +71,6 @@ See Section [*](#id3) for the kinds of supported events and their formats.
     }
 </pre>
 </font>
-</td></tr></tbody></table>
-
 
 <h3><a name="id2">Compiling and Running a Dynamic Analysis</a></h3>
 
