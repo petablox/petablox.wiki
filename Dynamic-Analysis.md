@@ -93,7 +93,7 @@ your dynamic program analysis, then you will need JDK 6 or higher, since this fu
 requires the <tt>java.lang.instrument</tt> API with class retransformation support (the latter
 support is available only in JDK 6 and higher).
 <p>You can change the default values of various properties for configuring your dynamic analysis;
-see Section [*](properties.html#id4) and Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id7">*</a> in Chapter <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties">*</a>.
+see Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id4">\*</a> and Section <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties#id7">\*</a> in Chapter <a href="https://github.com/petablox-project/petablox/wiki/Petablox-Properties">\*</a>.
 For instance:
 <ul><li>You can set property <tt>petablox.scope.kind</tt> to <tt>dynamic</tt> so that the program scope
 is computed dynamically (i.e., by running the program) instead of statically.
