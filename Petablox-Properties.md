@@ -162,7 +162,7 @@ scope computing algorithm queries the class hierarchy.
 --- 
 ####<tt>petablox.std.check.exclude</tt>
 <div class="quote"><p>
-<b>Type:</b> string list <br /><b>Description:</b> Partial list of prefixes of names of classes, typically inside the JDK standard library, to be excluded by analyses.  Interpretation of this property is analysis-specific. <br /><b>Default value:</b> <tt>"java.,javax.,sun.,com.sun.,com.ibm.,</tt> <tt>org.apache.harmony."</tt>
+<b>Type:</b> string list <br /><b>Description:</b> Partial list of prefixes of names of classes, typically inside the JDK standard library, to be excluded by analyses.  Interpretation of this property is analysis-specific. <br /><b>Default value:</b> <tt>"java.,javax.,sun.,com.sun.,com.ibm.,org.apache.harmony."</tt>
 </p></div>
 --- 
 ####<tt>petablox.ext.check.exclude</tt>
@@ -194,12 +194,12 @@ a line "<tt>&#35; name=...</tt>" in the <tt>.dlog</tt> file defining the analysi
 --- 
 ####<tt>petablox.print.methods</tt>
 <div class="quote"><p>
-<b>Type:</b> string list  <br /><b>Description:</b> List of methods whose intermediate representation to print to standard output. <br /><b>Default value:</b> <tt>""</tt> <br /><b>Note:</b> Specify each method in format <tt>mname:mdesc@cname</tt> where <tt>mname</tt> is the method's name, <tt>mdesc</tt> is the method's descriptor, and <tt>cname</tt> is the name of the method's declaring class. In <tt>cname</tt>, use `.' instead of `/', and use `<tt>&#35;</tt>' instead of `<tt>&#36;</tt>'. 
+<b>Type:</b> string list  <br /><b>Description:</b> List of methods whose intermediate representation to print to standard output. <br /><b>Default value:</b> <tt>""</tt> <br /><b>Note:</b> Specify each method in format <tt>mname:mdesc@cname</tt> where <tt>mname</tt> is the method's name, <tt>mdesc</tt> is the method's descriptor, and <tt>cname</tt> is the name of the method's declaring class. In <tt>cname</tt>, use '.' instead of '/', and use '<tt>&#35;</tt>' instead of '<tt>&#36;</tt>'. 
 </p></div>
 --- 
 ####<tt>petablox.print.classes</tt>
 <div class="quote"><p>
-<b>Type:</b> string list  <br /><b>Description:</b> List of classes whose intermediate representation to print to standard output. <br /><b>Default value:</b> <tt>""</tt> <br /><b>Note:</b> In class names, use `.' instead of `/', and use <tt>&#35;</tt> instead of the dollar character. 
+<b>Type:</b> string list  <br /><b>Description:</b> List of classes whose intermediate representation to print to standard output. <br /><b>Default value:</b> <tt>""</tt> <br /><b>Note:</b> In class names, use '.' instead of '/', and use <tt>&#35;</tt> instead of the dollar character. 
 </p></div>
 --- 
 ####<tt>petablox.print.all.classes</tt>
