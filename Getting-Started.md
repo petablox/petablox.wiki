@@ -59,21 +59,21 @@ equivalent commands to run Petablox.
 Petablox, is:
 
 <pre>
-java -cp &lt;CHORD_MAIN_DIR&gt;/petablox.jar -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; petablox.project.Boot
+java -cp &lt;PETABLOX_MAIN_DIR&gt;/petablox.jar -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; petablox.project.Boot
 </pre>
 
-<p>where <tt>&lt;CHORD_MAIN_DIR&gt;</tt> denotes the directory containing file <tt>petablox.jar</tt>; that directory is also expected
+<p>where <tt>&lt;PETABLOX_MAIN_DIR&gt;</tt> denotes the directory containing file <tt>petablox.jar</tt>; that directory is also expected
 to contain any shared libraries in Petablox's installation (e.g., <tt>libbuddy.so</tt> and <tt>libpetablox_instr_agent.so</tt>).
 <p>The alternate command, which is available only in the source installation of
 Petablox, is:
 
 <pre>
-ant -f &lt;CHORD_MAIN_DIR&gt;/build.xml -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; run
+ant -f &lt;PETABLOX_MAIN_DIR&gt;/build.xml -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; run
 </pre>
 
 <p>This command requires Apache Ant (a Java build tool) to be installed on your
 machine.  This command is used throughout this guide.  Also, the
-"<tt>-f &lt;CHORD_MAIN_DIR&gt;/build.xml</tt>" argument in the command is omitted
+"<tt>-f &lt;PETABLOX_MAIN_DIR&gt;/build.xml</tt>" argument in the command is omitted
 for brevity.
 <p>Each "<tt>-D&lt;key&gt;=&lt;val&gt;</tt>" argument in either of the above commands sets the
 system property named <tt>&lt;key&gt;</tt> to the value denoted by <tt>&lt;val&gt;</tt>.  The
