@@ -59,7 +59,8 @@ equivalent commands to run Petablox.
 Petablox, is:
 
 <pre>
-java -cp &lt;PETABLOX_MAIN_DIR&gt;/petablox.jar -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; petablox.project.Boot
+java -cp &lt;PETABLOX_MAIN_DIR&gt;/petablox.jar -D&lt;key1&gt;=&lt;val1&gt; ... -D&lt;keyN&gt;=&lt;valN&gt; \
+petablox.project.Boot
 </pre>
 
 <p>where <tt>&lt;PETABLOX_MAIN_DIR&gt;</tt> denotes the directory containing file <tt>petablox.jar</tt>; that directory is also expected
