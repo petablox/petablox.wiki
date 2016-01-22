@@ -127,10 +127,9 @@ standard extensions (i.e., classes in jar files in directory <tt>[java.home]/lib
 --- 
 ####<tt>petablox.reflect.kind</tt>
 <div class="quote"><p>
-<b>Type:</b> <tt>[none|dynamic|static|static&#95;cast]</tt> <br /><b>Description:</b> Algorithm to resolve reflection.  The choices are <tt>none</tt> (do not resolve any reflection),
+<b>Type:</b> <tt>[none|dynamic|external]</tt> <br /><b>Description:</b> Algorithm to resolve reflection.  The choices are <tt>none</tt> (do not resolve any reflection),
 <tt>dynamic</tt> (run the program and observe how reflection is resolved),
-<tt>static</tt> (resolve reflection statically but without analyzing casts), and
-<tt>static&#95;cast</tt> (resolve reflection statically by analyzing casts). <br /><b>Default value:</b> <tt>none</tt>
+<tt>external</tt> (resolve reflection dynamically using tamiflex which inlines reflective calls), and
 </p></div>
 --- 
 ####<tt>petablox.ch.kind</tt>
