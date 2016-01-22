@@ -129,7 +129,7 @@ standard extensions (i.e., classes in jar files in directory <tt>[java.home]/lib
 <div class="quote"><p>
 <b>Type:</b> <tt>[none|dynamic|external]</tt> <br /><b>Description:</b> Algorithm to resolve reflection.  The choices are <tt>none</tt> (do not resolve any reflection),
 <tt>dynamic</tt> (run the program and observe how reflection is resolved),
-<tt>external</tt> (resolve reflection dynamically using tamiflex which inlines reflective calls), and
+<tt>external</tt> (resolve reflection dynamically using tamiflex which inlines reflective calls).
 </p></div>
 --- 
 ####<tt>petablox.ch.kind</tt>
