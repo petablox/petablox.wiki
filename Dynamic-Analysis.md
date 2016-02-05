@@ -81,7 +81,7 @@ See Section [*](#id3) for the kinds of supported events and their formats.
 <p>Compile the analysis by placing the directory containing class <tt>MyDynamicAnalysis</tt> created
 above in the path defined by property <tt>petablox.ext.java.analysis.path</tt>.
 <p>Provide the IDs of program runs to be generated (say 1, 2, ..., M) and the command-line arguments to be
-used for the program in each of those runs (say <tt><args1></tt>, ..., <tt><argsM></tt>) via properties
+used for the program in each of those runs (say <pre><args1></pre>, ..., <pre><argsM></pre>) via properties
 <tt>petablox.run.ids=1,2,...,N</tt> and <tt>petablox.args.1=<args1></tt>, ..., <tt>petablox.args.M=<argsM></tt>.
 By default, <tt>petablox.run.ids=0</tt> and <tt>petablox.args.0=""</tt>, that is, the program will be run only
 once (using run ID 0) with no command-line arguments.
