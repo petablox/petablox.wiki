@@ -53,20 +53,24 @@ See Section [*](#id3) for the kinds of supported events and their formats.
         }
         @Override
         public void initPass() {
-            // ***TODO***: User code to be executed once before each instrumented program run starts.
+            // ***TODO***: User code to be executed once before each 
+            // instrumented program run starts.
         }
         @Override
         public void donePass() {
-            // ***TODO***: User code to be executed once after each instrumented program run finishes.
+            // ***TODO***: User code to be executed once after each 
+            // instrumented program run finishes.
         }
         @Override
         public void process<event1>(<args1>) {
-            // ***TODO***: User code for handling events of kind <event1> with format <args1>.
+            // ***TODO***: User code for handling events of kind <event1> 
+            // with format <args1>.
         }
         ...
         @Override
         public void process<eventN>(<argsN>) {
-            // ***TODO***: User code for handling events of kind <eventN> with format <argsN>.
+            // ***TODO***: User code for handling events of kind <eventN> 
+            // with format <argsN>.
         }
     }
 </pre>
