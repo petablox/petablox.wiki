@@ -13,8 +13,8 @@ The only methods that must be compulsorily overridden are method <tt>getInstrSch
 which must return an instance of the "instrumentation scheme" required by
 your dynamic analysis (i.e., the kind and format of events to be generated during an
 instrumented program's execution)
-plus each <tt>process&lt;event&gt;(&lt;args&gt;)</tt> method that corresponds to event <tt>&lt;event&gt;</tt>
-with format <tt>&lt;args&gt;</tt> enabled by the chosen instrumentation scheme.
+plus each <tt>process<event>(<args>)</tt> method that corresponds to event <tt><event></tt>
+with format <tt><args></tt> enabled by the chosen instrumentation scheme.
 See Section [*](#id3) for the kinds of supported events and their formats.
 <p>A sample such class <tt>MyDynamicAnalysis</tt> is shown below:
 
@@ -24,7 +24,7 @@ See Section [*](#id3) for the kinds of supported events and their formats.
     import petablox.instr.InstrScheme;
 
     // ***TODO***: analysis won't be recognized by Petablox without this annotation
-    @Petablox(name = "&lt;ANALYSIS_NAME&gt;")    
+    @Petablox(name = "<ANALYSIS_NAME>")    
     public class MyDynamicAnalysis extends DynamicAnalysis {
         InstrScheme scheme;
         @Override
@@ -32,13 +32,13 @@ See Section [*](#id3) for the kinds of supported events and their formats.
             if (scheme != null)
                 return scheme;
             scheme = new InstrScheme();
-            // ***TODO***: Choose (&lt;event1&gt;, &lt;args1&gt;), ... (&lt;eventN&gt;, &lt;argsN&gt;)
+            // ***TODO***: Choose (<event1>, <args1>), ... (<eventN>, <argsN>)
             // depending upon the kind and format of events required by this
             // dynamic analysis to be generated for this during an instrumented
             // program's execution.
-            scheme.set&lt;event1&gt;(&lt;args1&gt;);
+            scheme.set<event1>(<args1>);
             ...
-            scheme.set&lt;eventN&gt;(&lt;argsN&gt;);
+            scheme.set<eventN>(<argsN>);
             return scheme;
         }
         @Override
@@ -60,13 +60,13 @@ See Section [*](#id3) for the kinds of supported events and their formats.
             // ***TODO***: User code to be executed once after each instrumented program run finishes.
         }
         @Override
-        public void process&lt;event1&gt;(&lt;args1&gt;) {
-            // ***TODO***: User code for handling events of kind &lt;event1&gt; with format &lt;args1&gt;.
+        public void process<event1>(<args1>) {
+            // ***TODO***: User code for handling events of kind <event1> with format <args1>.
         }
         ...
         @Override
-        public void process&lt;eventN&gt;(&lt;argsN&gt;) {
-            // ***TODO***: User code for handling events of kind &lt;eventN&gt; with format &lt;argsN&gt;.
+        public void process<eventN>(<argsN>) {
+            // ***TODO***: User code for handling events of kind <eventN> with format <argsN>.
         }
     }
 </pre>
@@ -77,12 +77,12 @@ See Section [*](#id3) for the kinds of supported events and their formats.
 <p>Compile the analysis by placing the directory containing class <tt>MyDynamicAnalysis</tt> created
 above in the path defined by property <tt>petablox.ext.java.analysis.path</tt>.
 <p>Provide the IDs of program runs to be generated (say 1, 2, ..., M) and the command-line arguments to be
-used for the program in each of those runs (say <tt>&lt;args1&gt;</tt>, ..., <tt>&lt;argsM&gt;</tt>) via properties
-<tt>petablox.run.ids=1,2,...,N</tt> and <tt>petablox.args.1=&lt;args1&gt;</tt>, ..., <tt>petablox.args.M=&lt;argsM&gt;</tt>.
+used for the program in each of those runs (say <tt><args1></tt>, ..., <tt><argsM></tt>) via properties
+<tt>petablox.run.ids=1,2,...,N</tt> and <tt>petablox.args.1=<args1></tt>, ..., <tt>petablox.args.M=<argsM></tt>.
 By default, <tt>petablox.run.ids=0</tt> and <tt>petablox.args.0=""</tt>, that is, the program will be run only
 once (using run ID 0) with no command-line arguments.
 <p>To run the analysis, set property <tt>petablox.run.analyses</tt> to
-<tt>&lt;ANALYSIS_NAME&gt;</tt> (recall that <tt>&lt;ANALYSIS_NAME&gt;</tt> is the name provided
+<tt><ANALYSIS_NAME></tt> (recall that <tt><ANALYSIS_NAME></tt> is the name provided
 in the <tt>@Petablox</tt> annotation for class <tt>MyDynamicAnalysis</tt> created
 above).
 <p><b>Note:</b> The IBM J9 JVM on Linux is highly recommended if you intend to use Petablox for
