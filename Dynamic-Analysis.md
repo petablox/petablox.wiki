@@ -13,8 +13,8 @@ The only methods that must be compulsorily overridden are method <tt>getInstrSch
 which must return an instance of the "instrumentation scheme" required by
 your dynamic analysis (i.e., the kind and format of events to be generated during an
 instrumented program's execution)
-plus each <tt>process<event>(<args>)</tt> method that corresponds to event <tt><event></tt>
-with format <tt><args></tt> enabled by the chosen instrumentation scheme.
+plus each <tt>process<event>(<args>)</tt> method that corresponds to event <tt>&lt;event&gt;</tt>
+with format <tt>&lt;args&gt;</tt> enabled by the chosen instrumentation scheme.
 See Section [*](#id3) for the kinds of supported events and their formats.
 <p>A sample such class <tt>MyDynamicAnalysis</tt> is shown below:
 
