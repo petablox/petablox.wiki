@@ -34,23 +34,25 @@ Datalog.  They are summarized in the following table:
 Kind: </td><td  align="CENTER"> imperative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis">*</a>) </td><td  align="CENTER"> declarative (see Chapter <a href="https://github.com/petablox-project/petablox/wiki/Datalog-Analysis">*</a>) </td></tr>
 <tr><td  align="LEFT">
 Location: </td><td  align="CENTER">
-  <table><tbody><tr><td  align="CENTER">
+  
 
-  a <tt>.class</tt> file in the path denoted by property </td></tr>
-<tr><td  align="CENTER">
-<tt>petablox.java.analysis.path</tt> compiled </td></tr>
-<tr><td  align="CENTER">
-from a <tt>@Petablox</tt>-annotated class implementing </td></tr>
-<tr><td  align="CENTER">
+
+  a <tt>.class</tt> file in the path denoted by property 
+
+<tt>petablox.java.analysis.path</tt> compiled 
+
+from a <tt>@Petablox</tt>-annotated class implementing 
+
 interface <a href="https://github.com/petablox-project/petablox/tree/master/src/petablox/project/ITask.html"><tt>petablox.project.ITask</tt></a> 
-  </td></tr></tbody></table>
- </td><td  align="CENTER">
-  <table><tbody><tr><td  align="CENTER">
+ 
 
-  a <tt>.dlog</tt> file in the path denoted by property </td></tr>
-<tr><td  align="CENTER">
+ </td><td  align="CENTER">
+ 
+  a <tt>.dlog</tt> file in the path denoted by property 
+
 <tt>petablox.dlog.analysis.path</tt>
-  </td></tr></tbody></table>
+ 
+
  </td></tr>
 <tr><td  align="LEFT">
 Name: </td><td  align="CENTER"> via stmt <code>name="&lt;NAME&gt;"</code> in <tt>@Petablox</tt> annotation </td><td  align="CENTER"> via line "<code># name=&lt;NAME&gt;</code>" in <tt>.dlog</tt> file </td></tr>
