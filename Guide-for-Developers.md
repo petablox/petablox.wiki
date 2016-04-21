@@ -6,7 +6,7 @@
     * [Methods](https://github.com/petablox-project/petablox/wiki/Java-Program-Representation#id4)
     * [Control-Flow Graphs](https://github.com/petablox-project/petablox/wiki/Java-Program-Representation#id5)
     * [Units](https://github.com/petablox-project/petablox/wiki/Java-Program-Representation#id6)
-  * [A Petablox Project: Tasks, Targets, and Dependencies](https://github.com/petablox-project/petablox/wiki/https://github.com/petablox-project/petablox/wiki/A-Petablox-Project:-Tasks,-Targets-and-Dependencies)
+  * [A Petablox Project: Tasks, Targets, and Dependencies](https://github.com/petablox-project/petablox/wiki/A-Petablox-Project:-Tasks,-Targets-and-Dependencies)
   * [Writing an Analysis](https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis)
     * [JavaAnalysis](https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis#id1)
     * [ProgramDom](https://github.com/petablox-project/petablox/wiki/Writing-an-Analysis#id2)
