@@ -1,4 +1,7 @@
 ## Types
+This section outlines the relational schema for representing the LLVM IR type system. 
+Documentation for the type system itself is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#type-system.
+
 + [Void Type](http://releases.llvm.org/3.8.1/docs/LangRef.html#void-type)
 
     The Void Type has no value. It is represented in the relational schema as the string: `void`.
@@ -59,4 +62,27 @@
     + A Structure Type may be [opaque](http://releases.llvm.org/3.8.1/docs/LangRef.html#opaque-structure-types): `opaque_struct_type(id).`
     + A Structure Type has `n` fields: `struct_type_nfields(id, n).`
     + The `i`th field of a Structure Type has type `ty`: `struct_type_field(id, i, ty).`
+
+## Functions
+This section outlines the relational schema for representing an LLVM IR Function. 
+Documentation for LLVM Functions is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#functions
+
+The relational schema for a Function contains the following information:
++ The Function can be define as `id`: `function(id).`
++ The Function has a type (signature), `ty`: `function_type(id, ty).`
++ The name of the Function: `function_name(id, name).`
++ The Function [linkage type](#linkage-type), `link`: `function_linkage_type(id, link).`
++ The Function [visibility](#visibility), `vis`: `function_visibility(id, vis).`
++ A [calling convention](#calling-convention), `conv`: `function_calling_convention(id, conv).`
++ If the Function has an unnamed address: `function_unnamed_addr(id).`
++ The Function has an alignment of `n`: `function_alignment(id, n).`
++ If applicable, the garbage collector: `function_gc(id, gc).`
++ The Function may have a personality function, `fn`: `function_pers_fn(id, fn).`
++ For each [function attribute](#function-attribute), `attr`: `function_attribute(id, attr).`
++ For each [return attribute](#parameter-attribute), `attr`: `function_return_attribute(id, attr).`
++ The Function may be in custom section, `sect`: `function_section(id, sect).`
++ The `i`th parameter of the Function has a `param_id`: `function_param(id, i, param_id).`
++ For each [parameter attribute](#parameter-attribute) of the `i`th parameter, `attr`: `function_param_attr(id, i, attr).`
++ The Function has `n` parameters: `function_nparams(id, n).`
+
 
