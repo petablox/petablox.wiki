@@ -73,6 +73,34 @@ Documentation for the type system itself is located at: http://releases.llvm.org
     + A Structure Type has `n` fields: `struct_type_nfields(id, n).`
     + The `i`th field of a Structure Type has type `ty`: `struct_type_field(id, i, ty).`
 
+## Global Variables
+This section outlines the relational schema for representing and LLVM IR Global Variable.
+Documentation for Global Variables is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#global-variables
+
+The relational schema for a Global Variable contains the following information:
++ A variable `id` is a Global Variable: `global_variable(id).`
++ The variable has a type, `ty`: `global_variable_type(id, ty).`
++ The variable has a name: `global_variable_type(id, name).`
++ The variable has an alignment of `n`: `global_variable_alignment(id, n).`
++ The [linkage type](#linkage-type) of the variable, `link`: `global_variable_linkage_type(id, link).`
++ The [visibility](#visibility) of the variable, `vis`: `global_variable_visibility(id, vis).`
++ The variable may be initialized to some `val`: `global_variable_initializer(id, val).`
++ The section, `sect`, that the variable is stored in: `global_variable_section(id, sect).`
++ The [thread-local mode](#thread-local-mode) of the variable, `mode`: `global_threadlocal_mode(id, mode).`
++ A Global Variable may be declared constant: `global_variable_constant(id).`
+
+## Aliases
+This section outlines the relational schema for an LLVM IR global alias.
+Documentation for Aliases is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#aliases
+
+The relational schema for an Alias contains the following information:
++ A global value `id` is an Alias: `alias(id).`
++ An Alias has a type, `ty`: `alias_type(id, ty).`
++ An Alias has a name: `alias_name(id, name).`
++ The [linkage type](#linkage-type) of the Alias, `link`: `alias_linkage_type(id, link).`
++ The [visibility](#visibility) of the Alias, `vis`: `alias_visibility(id, vis).`
++ An Alias, `id` has an aliasee, `aliasee`: `aliase_aliasee(id, aliasee).`
+
 ## Functions
 This section outlines the relational schema for representing an LLVM IR Function. 
 Documentation for LLVM Functions is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#functions
