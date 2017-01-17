@@ -1,3 +1,13 @@
+## Control Flow
+This section discusses how to represent the control flow of an LLVM program using a relational schema.
+Control flow is represented as a series of basic blocks. Within each basic block is a series of instructions.
+The following relations are used to represent the control flow:
++ A basic block with an `id` has an entry instruction, `inst`: `basicblock_entry(id, inst).`
++ A basic block with an `id` has an exit instruction, `inst`: `basicblock_exit(id, inst).`
++ A basic block with an `id` has a predecessor block, `pred`: `basicblock_pred(id, pred).`
++ An instruction, `inst`, has a basic block, `bb`: `instruction_basicblock(inst, bb).`
++ An instruction `inst` has a sucessor, `next`: `instruction_next(inst, next).`
+
 ## Types
 This section outlines the relational schema for representing the LLVM IR type system. 
 Documentation for the type system itself is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#type-system.
