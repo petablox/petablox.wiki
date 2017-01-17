@@ -123,4 +123,52 @@ The relational schema for a Function contains the following information:
 + For each [parameter attribute](#parameter-attribute) of the `i`th parameter, `attr`: `function_param_attr(id, i, attr).`
 + The Function has `n` parameters: `function_nparams(id, n).`
 
+## Instructions
+This section outlines the relational schema for representing the various LLVM IR Instructions.
+Documentation for the LLVM Instruction set is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#instruction-reference
+
+### Terminator Instructions
+A basic block must end with a Terminator Instruction. This sub-section outlines the schema for representing terminator instructions.
++ [`ret`](http://releases.llvm.org/3.8.1/docs/LangRef.html#ret-instruction)
+
+    A `ret` instruction with an `id` will produce the following relations:
+    + `id` is a ret instruction: `ret_instruction(id).`
+    + If the return type is `void`: `ret_instruction_void(id).`
+    + Otherwise, the instruction returns `val`: `ret_instruction(id, val).`
+
++ [`br`](http://releases.llvm.org/3.8.1/docs/LangRef.html#br-instruction)
+
+    A `br` instruction with an `id` will produce the following relations:
+    + `id` is a `br` instruction: `br_instruction(id).`
+    If the instruction is a conditional branch:
+    + `id` is a conditional branch: `br_cond_instruction(id).`
+    + The instruction has a condition, `cond`: `br_cond_instruction_condition(id, cond).`
+    + If the condition is true, go to `true_label`: `br_cond_instruction_iftrue(id, true_label).`
+    + If the condition is false, go to `false_label`: `br_cond_instruction_iffalse(id, false_label).`
+    If the instruction is an unconditional branch:
+    + `id` is an unconditional branch: `br_uncond_instruction(id).`
+    + The branch goes to `label`: `br_uncond_dest(id, label).`
+
++ [`switch`](http://releases.llvm.org/3.8.1/docs/LangRef.html#switch-instruction)
+
+    A `switch` instruction with an `id` will produce the following relations:
+    + `id` is a switch instruction: `switch_instruction(id).`
+    + The instruction has a condition, `cond`: `switch_instruction(id, cond).`
+    + The instruction has a default `label`: `switch_instruction_default(id, label).`
+    + The instruction has `n` cases: `switch_instruction_ncases(id, n).`
+    + The `i`th case has a value, `val`: `switch_instruction_case_value(id, i, val).`
+    + The `i`th case has a destination `label`: `switch_instruction_case_label(id, i, label).`
+
++ [`indirectbr`](http://releases.llvm.org/3.8.1/docs/LangRef.html#indirectbr-instruction)
+
+    An `indirectbr` instruction with an `id` will produce the following relations:
+    + `id` is an indirectbr instruction: `indirectbr_instruction(id).`
+    + The instruction jumps to `address`: `indirectbr_instruction_address(id, addr).`
+    + The instruction has `n` possible labels: `indirectbr_instruction_nlabels(id, n).`
+    + The `i`th destination goes to `label`: `indirectbr_instruction_label(id, i, label).`
+
++ [`unreachable`](http://releases.llvm.org/3.8.1/docs/LangRef.html#unreachabl-instruction)
+
+    A `unreachable` instruction with an `id` will produce the following relations:
+    + `id` is a unreachable instruction: `unreachable_instruction(id).`
 
