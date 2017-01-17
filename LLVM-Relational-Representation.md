@@ -167,8 +167,28 @@ A basic block must end with a Terminator Instruction. This sub-section outlines 
     + The instruction has `n` possible labels: `indirectbr_instruction_nlabels(id, n).`
     + The `i`th destination goes to `label`: `indirectbr_instruction_label(id, i, label).`
 
-+ [`unreachable`](http://releases.llvm.org/3.8.1/docs/LangRef.html#unreachabl-instruction)
++ [`unreachable`](http://releases.llvm.org/3.8.1/docs/LangRef.html#unreachable-instruction)
 
     A `unreachable` instruction with an `id` will produce the following relations:
     + `id` is a unreachable instruction: `unreachable_instruction(id).`
+
+### Binary Operation Instructions
+This sub-section outlines the schema for representing binary operation instructions.
+This sub-section will account for both Binary Operations and Bitwise Binary Operations.
+Documentation for Binary Operation Instructions is located at: http://releases.llvm.org/3.8.1/docs/LangRef.html#binary-operations
+and http://releases.llvm.org/3.8.1/docs/LangRef.html#bitwise-binary-operations
+
+All binary operation instructions with an `id` and an operation, `op` will produce the following relations:
++ `id` is an `op` instruction: `op_instruction(id).`
++ The instruction has a first operand, `oper`: `op_instruction_first_operand(id, oper).`
++ The instruction has a second operand, `oper`: `op_instruction_second_operand(id, oper).`
+
+For example, if the operation is `add`, the following relations would be produced:
++ `add_instruction(id).`
++ `add_instruction_first_opearnd(id, oper).`
++ `add_instruction_second_opearnd(id, oper).`
+
+The valid operations are: `add`, `fadd`, `sub`, `fsub`, `mul`, `fmul`, `udiv`, `sdiv`, `fdiv`, `urem`, `srem`, `frem`,
+`shl`, `lshr`, `ashr`, `and`, `or` and `xor`.
+
 
