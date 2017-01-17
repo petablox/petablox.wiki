@@ -1,3 +1,17 @@
+# LLVM Relational Representation
+This document presents the schema used for representing a program written in the LLVM IR as a set of datalog relations.
+
+# Table of Contents
++ [Control Flow](#control-flow)
++ [Types](#types)
++ [Global Variables](#global-variables)
++ [Aliases](#aliases)
++ [Functions](#functions)
++ [Instructions](#instructions)
+    + [Terminator Instructions](#terminator-instructions)
+    + [Binary Operation Instructions](#binary-operation-instructions)
+    + [Vector Operation Instructions](#vector-operation-instructions)
+
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
 Control flow is represented as a series of basic blocks. Within each basic block is a series of instructions.
