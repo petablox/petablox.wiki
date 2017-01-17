@@ -191,4 +191,27 @@ For example, if the operation is `add`, the following relations would be produce
 The valid operations are: `add`, `fadd`, `sub`, `fsub`, `mul`, `fmul`, `udiv`, `sdiv`, `fdiv`, `urem`, `srem`, `frem`,
 `shl`, `lshr`, `ashr`, `and`, `or` and `xor`.
 
+### Vector Operation Instructions
+This sub-section outlines the schema for representing vector operation instructions.
++ [`extractelement`](http://releases.llvm.org/3.8.1/docs/LangRef.html#extractelement-instruction)
 
+    An `extractelement` instruction with an `id` will produce the following relations:
+    + `id` is an extractelement instruction: `extractelement_instruction(id).`
+    + The instruction is extracting an element from `vector`: `extractelement_instruction_base(id, vector).`
+    + The instruction extracts from index, `i`: `extractelement_instruction_index(id, i).`
+
++ [`insertelement`](http://releases.llvm.org/3.8.1/docs/LangRef.html#insertelement-instruction)
+
+    An `insertelement` instruction with an `id` will produce the following relations:
+    + `id` is an insertelement instruction: `insertelement_instruction(id).`
+    + The instruction is inserting an element into `vector`: `insertelement_instruction_base(id, vector).`
+    + The instruction is inserting the value `val`: `insertelement_instruction_value(id, val).`
+    + The instruction inserts at index, `i`: `insertelement_instruction_index(id, i).`
+
++ [`shufflevector`](http://releases.llvm.org/3.8.1/docs/LangRef.html#shufflevector-instruction)
+
+    A `shufflevector` instruction with an `id` will produce the following relations:
+    + `id` is a shufflevector instruction: `shufflevector_instruction(id).`
+    + The instruction shuffles `vec1`: `shufflevector_instruction_first_vector(id, vec1).`
+    + with `vec2`: `shufflevector_instruction_second_vector(id, vec2).`
+    + The instruction accepts a vector mask, `mask`: `shufflevector_instruction_mask(id, mask).`
