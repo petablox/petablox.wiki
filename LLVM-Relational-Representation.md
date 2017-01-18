@@ -12,6 +12,7 @@ This document presents the schema used for representing a program written in the
     + [Binary Operation Instructions](#binary-operation-instructions)
     + [Vector Operation Instructions](#vector-operation-instructions)
     + [Aggregate Operation Instructions](#aggregate-operation-instructions)
+    + [Memory Access and Addressing Operation Instructions](#memory-operation-instructions)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -249,3 +250,70 @@ This sub-section outlines the schema for representing aggregate operation instru
     + The instruction is inserting `val`: `insertvalue_instruction_value(id, val).`
     + The instruction accepts `n` indices: `insertvalue_instruction_nindices(id, n).`
     + The `i`th index has a value of `val`: `insertvalue_instruction_index(id, i, val).`
+
+### Memory Operation Instructions
+This sub-section outlines the schema for representing memory access and addressing operations.
++ [`alloca`](http://releases.llvm.org/3.8.1/docs/LangRef.html#alloca-instruction)
+
+    An `alloca` instruction with an `id` will produce the following relations:
+    + `id` is an alloca instruction: `alloca_instruction(id).`
+    + The instruction has an alignment of `n`: `alloca_instruction_alignment(id, n).`
+    + The instruction allocates a space of size `n`: `alloca_instruction_size(id, n).`
+    + The instruction allocates space for type `ty`: `alloca_instruction_type(id, ty).`
+
++ [`load`](http://releases.llvm.org/3.8.1/docs/LangRef.html#load-instruction)
+
+    A `load` instruction with an `id` will produce the following relations:
+    + `id` is a load instruction: `load_instruction(id).`
+    + The instruction has an alignment of `n`: `load_instruction_alignment(id, n).`
+    + The instruction has an [ordering](#ordering) of `ord`: `load_instruction_ordering(id, ord).`
+    + If the instruction is volatile: `load_instruction_volatile(id).`
+    + The instruction loads from `addr`: `load_instruction_address(id, addr).`
+
++ [`store`](http://releases.llvm.org/3.8.1/docs/LangRef.html#store-instruction)
+
+    A `store` instruction with an `id` will produce the following relations:
+    + `id` is a store instruction: `store_instruction(id).`
+    + The instruction has an alignment of `n`: `store_instruction_alignment(id, n).`
+    + The instruction has an [ordering](#ordering) of `ord`: `store_instruction_ordering(id, ord).`
+    + If the instruction is volatile: `store_instruction_volatile(id).`
+    + The instruction stores the value `val`: `store_instruction_value(id, val).`
+    + The instruction stores to `addr`: `store_instruction_address(id, addr).`
+
++ [`fence`](http://releases.llvm.org/3.8.1/docs/LangRef.html#fence-instruction)
+
+    A `fence` instruction with an `id` will produce the following relations:
+    + `id` is a fence instruction: `fence_instruction(id).`
+    + The instruction has an [ordering](#ordering) of `ord`: `fence_instruction_ordering(id, ord).`
+
++ [`cmpxchg`](http://releases.llvm.org/3.8.1/docs/LangRef.html#cmpxchg-instruction)
+
+    A `cmpxchg` instruction with an `id` will produce the following relations:
+    + `id` is a cmpxchg instruction: `cmpxchg_instruction(id).`
+    + The instruction has a sucess [ordering](#ordering) of `succ_ord`: `cmpxchg_instruction_success_ordering(id, succ_ord).`
+    + The instruction has a failure [ordering](#ordering) of `fail_ord`: `cmpxchg_instruction_failure_ordering(id, fail_ord).`
+    + If the instruction is volatile: `cmpxchg_instruction_volatile(id).`
+    + The instruction modifies memory at `addr`: `cmpxchg_instruction_address(id, addr).`
+    + The instruction compares the value at `addr` to `cmp`: `cmpxchg_instruction_cmp(id, cmp).`
+    + If the comparison is equal, instruction writes `new` to `addr`: `cmpxchg_instruction_new(id, new).`
+
++ [`atomicrmw`](http://releases.llvm.org/3.8.1/docs/LangRef.html#atomicrmw-instruction)
+
+    An `atomicrmw` instruction with an `id` will produce the following relations:
+    + `id` is an atomicrmw instruction: `atomicrmw_instruction(id).`
+    + The instruction has an [ordering](#ordering) of `ord`: `atomicrmw_instruction_ordering(id, ord).`
+    + If the instruction is volatile: `atomicrmw_instruction_volatile(id).`
+    + The isntruction applies the operation `op`: `atomicrmw_instruction_opeartion(id, op).`
+    + The operand to the operation is `val`: `atomicrmw_instruction_value(id, val).` 
+    + The instruction has an `addr` to modify: `atomicrmw_instruction_address(id, addr).`
+
++ [`getelementptr`](http://releases.llvm.org/3.8.1/docs/LangRef.html#getelementptr-instruction)
+
+    A `getelementptr` instruction with an `id` will produce the following relations:
+    +  `id` is a getelementptr instruction: `getelementptr_instruction(id).`
+    + If the instruction is declared in bounds: `getelementptr_instruction_inbounds(id).`
+    + The instruction refers to an element with base `addr`: `getelementptr_instruction_base(id, addr).`
+    + The instruction has `n` indices: `getelementptr_instruction_nindices(id, n).`
+    + The `i`th instruction has a value of `val`: `getelementptr_instruction_index(id, i, val).`
+
+
