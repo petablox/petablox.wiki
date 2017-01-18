@@ -13,6 +13,7 @@ This document presents the schema used for representing a program written in the
     + [Vector Operation Instructions](#vector-operation-instructions)
     + [Aggregate Operation Instructions](#aggregate-operation-instructions)
     + [Memory Access and Addressing Operation Instructions](#memory-operation-instructions)
+    + [Conversion Operation Instructions](#conversion-operation-instructions)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -316,4 +317,21 @@ This sub-section outlines the schema for representing memory access and addressi
     + The instruction has `n` indices: `getelementptr_instruction_nindices(id, n).`
     + The `i`th instruction has a value of `val`: `getelementptr_instruction_index(id, i, val).`
 
+### Conversion Operation Instructions
+This sub-section outlines the schema for representing conversion operations.
+
+All conversion operation instructions with an `id` and an operation, `op` will produce the following relations:
++ `id` is an `op` instruction: `op_instruction(id).`
++ The instruction converts value `val`: `op_instruction_from(id, val).`
++ The instruction has a from type of `ty`: `op_instruction_from_type(id, ty).`
++ The instruction has a to type of `ty`: `op_instruction_to_type(id, ty).`
+
+For example, if the operation is `trunc`, the following relations would be produced:
++ `trunc_instruction(id).`
++ `trunc_instruction_from(id, val).`
++ `trunc_instruction_from_type(id, i32).`
++ `trunc_instruction_to_type(id, i16).`
+
+The valid operations are: `trunc`, `zext`, `sext`, `fptrunc`, `fpext`, `fptoui`, `fptosi`, `uitofp`, `sitofp`,
+`ptrtoint`, `inttoptr`, `bitcast` and `addrspacae`.
 
