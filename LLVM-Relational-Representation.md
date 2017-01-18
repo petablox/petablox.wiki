@@ -11,6 +11,7 @@ This document presents the schema used for representing a program written in the
     + [Terminator Instructions](#terminator-instructions)
     + [Binary Operation Instructions](#binary-operation-instructions)
     + [Vector Operation Instructions](#vector-operation-instructions)
+    + [Aggregate Operation Instructions](#aggregate-operation-instructions)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -229,3 +230,22 @@ This sub-section outlines the schema for representing vector operation instructi
     + The instruction shuffles `vec1`: `shufflevector_instruction_first_vector(id, vec1).`
     + with `vec2`: `shufflevector_instruction_second_vector(id, vec2).`
     + The instruction accepts a vector mask, `mask`: `shufflevector_instruction_mask(id, mask).`
+
+### Aggregate Operation Instructions
+This sub-section outlines the schema for representing aggregate operation instructions.
++ [`extractvalue`](http://releases.llvm.org/3.8.1/docs/LangRef.html#extractvalue-instruction)
+
+    An `extractvalue` instruction with an `id` will produce the following relations:
+    + `id` is an extractvalue instruction: `extractvalue_instruction(id).`
+    + The instruction is extracting a value from `agg`: `extractvalue_instruction_base(id, agg).`
+    + The instruction accepts `n` indices: `extractvalue_instruction_nindices(id, n).`
+    + The `i`th index has a value of `val`: `extractvalue_instruction_index(id, i, val).`
+
++ [`insertvalue`](http://releases.llvm.org/3.8.1/docs/LangRef.html#insertvalue-instruction)
+
+    An `insertvalue` instruction with an `id` will produce the following relations:
+    + `id` is an insertvalue instruction: `insertvalue_instruction(id).`
+    + The instruction is inserting a value into `agg`: `insertvalue_instruction_base(id, agg).`
+    + The instruction is inserting `val`: `insertvalue_instruction_value(id, val).`
+    + The instruction accepts `n` indices: `insertvalue_instruction_nindices(id, n).`
+    + The `i`th index has a value of `val`: `insertvalue_instruction_index(id, i, val).`
