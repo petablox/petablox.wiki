@@ -14,6 +14,7 @@ This document presents the schema used for representing a program written in the
     + [Aggregate Operation Instructions](#aggregate-operation-instructions)
     + [Memory Access and Addressing Operation Instructions](#memory-operation-instructions)
     + [Conversion Operation Instructions](#conversion-operation-instructions)
+    + [Other Instructions](#other-operation-instructions)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -335,3 +336,60 @@ For example, if the operation is `trunc`, the following relations would be produ
 The valid operations are: `trunc`, `zext`, `sext`, `fptrunc`, `fpext`, `fptoui`, `fptosi`, `uitofp`, `sitofp`,
 `ptrtoint`, `inttoptr`, `bitcast` and `addrspacae`.
 
+### Other Operation Instructions
+This sub-section outlines the relational schema for instructions that do not fall into other categories.
++ [`icmp`](http://releases.llvm.org/3.8.1/docs/LangRef.html#icmp-instruction)
+
+    An `icmp` instruction with an `id` will produce the following relations:
+    + `id` is an icmp instruction: `icmp_instruction(id).`
+    + The instruction has the condition `cond`: `icmp_instruction_condition(id, cond).`
+    + The instruction has a first operand, `oper`: `icmp_instruction_first_operand(id, oper).`
+    + The instruction has a second operand, `oper`: `icmp_instruction_second_operand(id, oper).`
+
++ [`fcmp`](http://releases.llvm.org/3.8.1/docs/LangRef.html#fcmp-instruction)
+
+    An `fcmp` instruction with an `id` will produce the following relations:
+    + `id` is an fcmp instruction: `fcmp_instruction(id).`
+    + The instruction has the condition `cond`: `fcmp_instruction_condition(id, cond).`
+    + The instruction has a first operand, `oper`: `fcmp_instruction_first_operand(id, oper).`
+    + The instruction has a second operand, `oper`: `fcmp_instruction_second_operand(id, oper).`
+
++ [`phi`](http://releases.llvm.org/3.8.1/docs/LangRef.html#phi-instruction)
+
+    A `phi` instruction with an `id` will produce the following relations:
+    + `id` is a phi instruction: `phi_instruction(id).`
+    + The instruction has a type, `ty`: `phi_instruction_type(id, ty).`
+    + The instruction has `n` pairs: `phi_instruction_npairs(id, n).`
+    + The `i`th pair has a value of `val`: `phi_instruction_pair_val(id, i, val).`
+    + The `i`th pair has a label of `label`: `phi_instruction_pair_label(id, i, label).`
+
++ [`select`](http://releases.llvm.org/3.8.1/docs/LangRef.html#select-instruction)
+
+    A `select` instruction with an `id` will produce the following relations:
+    + `id` is a select instruction: `select_instruction(id).`
+    + The instruction selects based on condition, `cond`: `select_instruction_condition(id, cond).`
+    + If the condition is true, select the `true_val`: `select_instruction_true(id, true_val).`
+    + If the condition is false, select the `false_val`: `select_instruction_false(id, false_val).`
+
++ [`call`](http://releases.llvm.org/3.8.1/docs/LangRef.html#call-instruction)
+
+    A `call` instruction with an `id` will produce the following relations:
+    + `id` is a call instruction: `call_instruction(id).`
+    + The function, `func`, being called: `call_instruction_function(id, func).`
+    + If tail call optimizations can be used: `call_instruction_tail(id).`
+    + The function return type, `ty`: `call_instruction_return_type(id, ty).`
+    + For each [function attribute](#function-attributes), `attr`: `call_instruction_fn_attribute(id, attr).`
+    + For each [return attribute](#parameter-attributes), `attr`: `call_instruction_return_attribute(id, attr).`
+    + The `i`th argument, `arg`: `call_instruction_arg(id, i, arg).`
+    + For each [parameter attribute](#parameter-attributes) for the `i`th argument, `attr`: `call_instruction_param_attribute(id, i, attr).`
+    + The instruction [calling convention](#calling-conventions), `conv`: `call_instruction_calling_convention(id, conv).`
+    + The function signature, `sig`: `call_instruction_signature(id, sig).`
+    + If the instruction is a direct call: `direct_call_instruction(id).`
+    + If the instruction is an indirect call: `indirect_call_instruction(id).`
+
++ [`va_arg`](http://releases.llvm.org/3.8.1/docs/LangRef.html#va-arg-instruction)    
+
+    A `va_arg` instruction with an `id` will produce the following relations:
+    + `id` is a va_arg instruction: `va_arg_instruction(id).`
+    + The instruction type, `ty`: `va_arg_instruction_type(id, ty).`
+    + The instruction points to an argument list, `arg`: `va_arg_instruction_va_list(id, arg).`
