@@ -15,6 +15,10 @@ This document presents the schema used for representing a program written in the
     + [Memory Access and Addressing Operation Instructions](#memory-operation-instructions)
     + [Conversion Operation Instructions](#conversion-operation-instructions)
     + [Other Instructions](#other-operation-instructions)
++ [Other Information](#other-information)
+    + [Attributes](#attributes)
+        + [Function Attributes](#function-attributes)
+        + [Parameter Attributes](#parameter-attributes)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -393,3 +397,26 @@ This sub-section outlines the relational schema for instructions that do not fal
     + `id` is a va_arg instruction: `va_arg_instruction(id).`
     + The instruction type, `ty`: `va_arg_instruction_type(id, ty).`
     + The instruction points to an argument list, `arg`: `va_arg_instruction_va_list(id, arg).`
+
+## Other Information
+This section outlines the relations that are created to represent the various information that instructions might need.
+This information includes attributes, calling convention, linkage type, ordering and visibility.
+
+### Attributes
+Attributes communicate additional information about either a function or a parameter. 
+In the relational schema, an attribute is represented as a string. The string is the name of the attribute.
+
+#### Function Attributes
+The following are valid function attributes:
+`alignstack`, `alwaysinline`, `builtin`, `cold`, `convergent`, `inaccessiblememonly`, 
+`inaccessiblemem_or_argmemonly`, `inlinehint`, `jumptable`, `minsize`, `naked`, `nobuiltin`, 
+`noduplicate`, `noimplicitfloat`, `noinline`, `nonlazybind`, `noredzone`, `noreturn`, 
+`norecurse`, `nounwind`, `optnone`, `optsize`, `readnone`, `readonly`, `argmemonly`, 
+`returns_twice`, `safestack`, `sanitize_address`, `sanitize_memory`, `sanitize_thread`, 
+`ssp`, `sspreq`, `sspstrong` and `uwtable`
+
+#### Parameter Attributes
+Parameter attributes may be applied to any function parameter or return type.
+The following are valid parameter attributes:
+`zeroext`, `signext`, `inreg`, `byval`, `inalloca`, `sret`, `align`, `noalias`, 
+`nocapture`, `nest`, `returned`, `nonnull`, `dereferenceable` and `dereferenceable_or_null`
