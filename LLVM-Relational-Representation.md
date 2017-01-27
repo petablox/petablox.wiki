@@ -420,3 +420,12 @@ Parameter attributes may be applied to any function parameter or return type.
 The following are valid parameter attributes:
 `zeroext`, `signext`, `inreg`, `byval`, `inalloca`, `sret`, `align`, `noalias`, 
 `nocapture`, `nest`, `returned`, `nonnull`, `dereferenceable` and `dereferenceable_or_null`
+
+### Calling Conventions
+Functions and `call` instructions have an optional calling convention specification.
+In the relational schema, a calling convention is represented as a string. The string is the name of the convention.
+The following are valid calling conventions:
+`ccc`, `fastcc`, `coldcc`, `cc 10`, `cc 11`, `webkit_jscc`, `anyregcc`, `preserve_mostcc`, `preserve_allcc`,
+`swiftcc` and `cxx_fast_tlscc`.
+
+
