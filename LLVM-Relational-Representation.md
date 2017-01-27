@@ -19,6 +19,8 @@ This document presents the schema used for representing a program written in the
     + [Attributes](#attributes)
         + [Function Attributes](#function-attributes)
         + [Parameter Attributes](#parameter-attributes)
+    + [Calling Conventions](#calling-conventions)
+    + [Linkage Types](#linkage-types)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -428,4 +430,9 @@ The following are valid calling conventions:
 `ccc`, `fastcc`, `coldcc`, `cc 10`, `cc 11`, `webkit_jscc`, `anyregcc`, `preserve_mostcc`, `preserve_allcc`,
 `swiftcc` and `cxx_fast_tlscc`.
 
-
+### Linkage Types
+All global variables and functions have a linkage type. 
+In the relational schema, a linkage type is represented by a string. The string is the name of the type.
+The following are valid linkage types:
+`private`, `internal`, `available_externally`, `linkonce`, `weak`, `common`, `appending`, `extern_weak`,
+`linkonce_odr`, `weak_odr` and `external`.
