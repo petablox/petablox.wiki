@@ -21,6 +21,7 @@ This document presents the schema used for representing a program written in the
         + [Parameter Attributes](#parameter-attributes)
     + [Calling Conventions](#calling-conventions)
     + [Linkage Types](#linkage-types)
+    + [Atomic Memory Ordering Constraints](#orderings)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -436,3 +437,9 @@ In the relational schema, a linkage type is represented by a string. The string 
 The following are valid linkage types:
 `private`, `internal`, `available_externally`, `linkonce`, `weak`, `common`, `appending`, `extern_weak`,
 `linkonce_odr`, `weak_odr` and `external`.
+
+### Orderings
+Atomic instructions take an ordering parameter that determine synchronization.
+In the relational schema, an ordering is represented as a string. The string is the name of the ordering constraint.
+The following are valid ordering constraints:
+`unordered`, `monotonic`, `acquire`, `release`, `acq_rel` and `seq_cst`.
