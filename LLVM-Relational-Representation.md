@@ -22,6 +22,7 @@ This document presents the schema used for representing a program written in the
     + [Calling Conventions](#calling-conventions)
     + [Linkage Types](#linkage-types)
     + [Atomic Memory Ordering Constraints](#orderings)
+    + [Visibility Styles](#visibility-styles)
 
 ## Control Flow
 This section discusses how to represent the control flow of an LLVM program using a relational schema.
@@ -443,3 +444,9 @@ Atomic instructions take an ordering parameter that determine synchronization.
 In the relational schema, an ordering is represented as a string. The string is the name of the ordering constraint.
 The following are valid ordering constraints:
 `unordered`, `monotonic`, `acquire`, `release`, `acq_rel` and `seq_cst`.
+
+### Visibility Styles
+All global variables and functions have a visibility style.
+In the relational schema, a visibility style is represented as a string. The string is the name of the style.
+The following are valid visibility styles:
+`default`, `hidden` and `protected`.
